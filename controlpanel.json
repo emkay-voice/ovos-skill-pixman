@@ -1,0 +1,117 @@
+{
+ "controlpanel": 1,
+ "id": "pixman",
+ "title": "pixman.title",
+ "group": "everyday",
+ "order": 75,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.pixman.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "pixman.intro"
+  },
+  {
+   "type": "status",
+   "heading": "pixman.game",
+   "query": "ovos.pixman.status",
+   "refresh": 10,
+   "rows": [
+    {
+     "text": "pixman.none",
+     "when": "!saved"
+    },
+    {
+     "text": "pixman.playing",
+     "when": "playing"
+    },
+    {
+     "label": "pixman.level",
+     "value": "{level}",
+     "when": "saved"
+    },
+    {
+     "label": "pixman.points",
+     "value": "{points}",
+     "when": "saved"
+    },
+    {
+     "label": "pixman.lives",
+     "value": "{lives}",
+     "when": "saved"
+    }
+   ],
+   "actions": [
+    {
+     "label": "pixman.play",
+     "send": "ovos.pixman.start",
+     "done": "pixman.started",
+     "when": "!playing"
+    },
+    {
+     "label": "pixman.reset",
+     "send": "ovos.pixman.reset",
+     "done": "pixman.was_reset",
+     "when": "saved",
+     "confirm": "pixman.confirm_reset"
+    },
+    {
+     "label": "pixman.stop",
+     "send": "ovos.pixman.stop",
+     "when": "playing"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "pixman.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "pictures",
+     "label": "pixman.pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "music",
+     "label": "pixman.music",
+     "type": "checkbox",
+     "default": true,
+     "hint": "pixman.music_hint"
+    },
+    {
+     "name": "music_volume",
+     "label": "pixman.music_volume",
+     "type": "slider",
+     "default": 30,
+     "min": 5,
+     "max": 100,
+     "step": 5
+    },
+    {
+     "name": "layout",
+     "label": "pixman.layout",
+     "type": "select",
+     "default": "auto",
+     "options": [
+      {
+       "value": "auto",
+       "label": "pixman.layout_auto"
+      },
+      {
+       "value": "portrait",
+       "label": "pixman.layout_portrait"
+      },
+      {
+       "value": "landscape",
+       "label": "pixman.layout_landscape"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

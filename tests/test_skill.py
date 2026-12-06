@@ -124,3 +124,29 @@ def test_the_game_goes_first_through_ovos_core(skill):
     assert sent(skill, "intent.service.skills.activate")
     turn(skill, "stop playing")
     assert sent(skill, "intent.service.skills.deactivate")
+
+
+def test_the_control_panel_page(skill):
+    """controlpanel.json's status block, and its buttons, over the bus."""
+    import json
+    from conftest import ROOT
+    page = json.loads((ROOT / "controlpanel.json").read_text())
+    assert page["bus"] == "ovos.pixman." and (ROOT / page["icon"]).exists()
+    for lang in [d.name for d in (ROOT / "locale").iterdir()]:
+        texts = json.loads((ROOT / "locale" / lang / "controlpanel.json").read_text())
+        wanted = {v for v in json.dumps(page).split('"') if v.startswith("pixman.")}
+        assert wanted <= set(texts), (lang, wanted - set(texts))
+    answers = []
+    skill.bus.on("ovos.pixman.status.response", lambda m: answers.append(m.data))
+    skill.bus.emit(Message("ovos.pixman.status", {}))
+    assert answers[-1] == {"saved": False, "playing": False}
+    skill.bus.emit(Message("ovos.pixman.start", {}))
+    assert skill.game is not None
+    skill.bus.emit(Message("ovos.pixman.status", {}))
+    assert answers[-1]["saved"] and answers[-1]["playing"]
+    skill.bus.emit(Message("ovos.pixman.stop", {}))
+    skill.bus.emit(Message("ovos.pixman.status", {}))
+    assert answers[-1]["saved"] and not answers[-1]["playing"]
+    skill.bus.emit(Message("ovos.pixman.reset", {}))
+    skill.bus.emit(Message("ovos.pixman.status", {}))
+    assert answers[-1] == {"saved": False, "playing": False}
