@@ -31,6 +31,7 @@ from ovos_utils.ocp import MediaEntry, MediaType, PlaybackType, PlayerState, Pla
 from ovos_utils.process_utils import RuntimeRequirements
 from ovos_workshop.decorators import intent_handler, ocp_featured_media, ocp_search
 from ovos_workshop.skills.common_play import OVOSCommonPlaybackSkill
+from ovos_workshop.skills.converse import ConversationalSkill
 
 from .engine import Game, new_game, normalize
 from .picture import compose, data_url
@@ -45,7 +46,7 @@ POWER_MUSIC = {"style": "rock", "tempo": 150, "parts": ["drums", "bass", "guitar
 WON_MUSIC = {"style": "disco", "tempo": 124, "parts": ["drums", "bass", "strings", "brass", "piano"]}
 
 
-class PixmanSkill(OVOSCommonPlaybackSkill):
+class PixmanSkill(ConversationalSkill, OVOSCommonPlaybackSkill):
     """A common play skill too: OCP takes every "play ...", so "play Pixman"
     comes here through OCP's search, as a game (MediaType.GAME)."""
 
@@ -67,6 +68,7 @@ class PixmanSkill(OVOSCommonPlaybackSkill):
                          resume_handler=self._ocp_resume, **kwargs)
 
     def initialize(self):
+        self.add_event(f"{self.skill_id}.turn", self.handle_turn)
         self.add_event("ovos.phal.sensor", self.handle_sensor)
         threading.Thread(target=self._ask_orientation, daemon=True).start()
         try:
@@ -168,6 +170,13 @@ class PixmanSkill(OVOSCommonPlaybackSkill):
         self._save()
         self._keep_active()
 
+    def _leave(self):
+        """Out of the active skills: what is said is everybody's again."""
+        try:
+            self.deactivate()
+        except Exception:
+            pass
+
     def _keep_active(self):
         activate = getattr(self, "activate", None)
         if activate:
@@ -180,11 +189,18 @@ class PixmanSkill(OVOSCommonPlaybackSkill):
         return self.game is not None
 
     def converse(self, message=None):
-        """While a game is on, what is said goes to the game."""
+        """While a game is on, what is said goes to the game - before any other
+        skill's intents ("down" is the game's, not the screen brightness'). The
+        answer to ovos-core is quick; the turn is played on the skill's own event."""
         if not self.game or message is None:
             return False
-        self.play_turn((message.data.get("utterances") or [""])[0])
+        utterance = (message.data.get("utterances") or [""])[0]
+        self.bus.emit(message.forward(f"{self.skill_id}.turn", {"utterance": utterance}))
         return True
+
+    def handle_turn(self, message):
+        if self.game:
+            self.play_turn(message.data.get("utterance", ""))
 
     def play_turn(self, utterance):
         if self._match(utterance, "quit"):
@@ -205,6 +221,7 @@ class PixmanSkill(OVOSCommonPlaybackSkill):
             self._play_music()
             self.speak(answer)
             self.game = None
+            self._leave()
             self._ocp_stopped()
             return
         if game.g["lost"]:
@@ -219,6 +236,7 @@ class PixmanSkill(OVOSCommonPlaybackSkill):
 
     def end(self):
         self.game = None
+        self._leave()
         self._stop_music()
         self._ocp_stopped()
         try:
@@ -226,10 +244,17 @@ class PixmanSkill(OVOSCommonPlaybackSkill):
         except Exception:
             pass
 
+    def can_stop(self, message=None):
+        """The stop pipeline asks first: "stop" ends a game that is on."""
+        return bool(self.game)
+
     def stop(self):
+        """"Stop": the game is saved and ends - "play ..." goes on with it."""
         if self.game:
             self._save()
+            bye = self._say("bye")
             self.end()
+            self.speak(bye)
             return True
         return False
 

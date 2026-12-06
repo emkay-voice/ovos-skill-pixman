@@ -90,3 +90,37 @@ def test_a_standing_screen_turns_the_maze(skill):
     skill.settings["layout"] = "landscape"
     turn(skill, "where am i")
     assert not skill.game.turned
+
+
+def test_stop_stops_the_game(skill):
+    """ovos-core's stop pipeline asks the skill (can_stop) and then stops it."""
+    skill.handle_play(say("play pixman"))
+    answers = []
+    skill.bus.on("skill.stop.pong", lambda m: answers.append(m.data["can_handle"]))
+    skill.bus.emit(Message(f"{skill.skill_id}.stop.ping", {}))
+    assert answers == [True]
+    skill.bus.emit(Message(f"{skill.skill_id}.stop", {}))
+    assert not skill.game and not skill.can_stop()
+    assert "Say play" in skill.said[-1] or "Say continue" in skill.said[-1]
+
+
+def test_the_game_goes_first_through_ovos_core(skill):
+    """ovos-core asks the active skills first (converse): the game takes what is said,
+    so "down" is the game's - not another skill's (screen brightness)."""
+    skill.handle_play(say("play pixman"))
+    answers = []
+    skill.bus.on("skill.converse.pong", lambda m: answers.append(("pong", m.data["can_handle"])))
+    skill.bus.on("skill.converse.response", lambda m: answers.append(("response", m.data["result"])))
+    skill.bus.emit(Message(f"{skill.skill_id}.converse.ping", {}))
+    said = len(skill.said)
+    skill.bus.emit(Message(f"{skill.skill_id}.converse.request", {"utterances": ["status"], "lang": "en-US"}))
+    import time
+    for _ in range(50):                       # ovos-workshop answers converse on a thread
+        if ("response", True) in answers:
+            break
+        time.sleep(0.1)
+    time.sleep(0.2)
+    assert ("pong", True) in answers and ("response", True) in answers and len(skill.said) == said + 1
+    assert sent(skill, "intent.service.skills.activate")
+    turn(skill, "stop playing")
+    assert sent(skill, "intent.service.skills.deactivate")

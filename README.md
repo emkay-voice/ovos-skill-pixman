@@ -20,8 +20,9 @@ ghosts take their steps. The maze is on the screen and the jam band plays along.
 "stop spillet"                                                           (Danish)
 ```
 
-While you play, everything you say goes to the game – until you say *stop playing*, or a few minutes
-pass in silence.
+While you play, everything you say goes to the game first – before any other skill, so *down* is
+Pixman's and not the screen brightness' – until you say *stop* or *stop playing* (the game is saved),
+or a few minutes pass in silence.
 
 ## How it plays
 
