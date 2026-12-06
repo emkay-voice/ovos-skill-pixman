@@ -37,7 +37,7 @@ from .engine import Game, new_game, normalize
 from .picture import compose, data_url
 
 ICON = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/icon.png"
-DEFAULTS = {"music": True, "music_volume": 30, "pictures": True, "layout": "auto"}
+DEFAULTS = {"music": True, "music_volume": 20, "pictures": True, "layout": "auto"}
 #: the band, maze by maze - and faster while the ghosts are blue
 MUSIC = [{"style": "funk", "tempo": 104, "parts": ["drums", "bass", "guitar", "organ"]},
          {"style": "disco", "tempo": 116, "parts": ["drums", "bass", "strings", "piano"]},
@@ -338,7 +338,8 @@ class PixmanSkill(ConversationalSkill, OVOSCommonPlaybackSkill):
         if music == self._music:
             return
         self._stop_music()
-        volume = min(1.0, 0.2 * self._setting("music_volume") / 30)
+        # background music: low, and never turned down while Emkay speaks (steady)
+        volume = min(1.0, 0.18 * self._setting("music_volume") / 30)
         data = dict(music, volume=round(volume, 2), lang=self.lang, steady=True)
         threading.Thread(target=self._band, args=(data,), daemon=True).start()
         self._music = music

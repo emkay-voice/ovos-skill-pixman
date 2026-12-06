@@ -150,3 +150,17 @@ def test_the_control_panel_page(skill):
     skill.bus.emit(Message("ovos.pixman.reset", {}))
     skill.bus.emit(Message("ovos.pixman.status", {}))
     assert answers[-1] == {"saved": False, "playing": False}
+
+
+def test_background_music_is_low_and_steady(skill):
+    """The band plays under the game: quiet, and not turned down while Emkay speaks."""
+    played = []
+    skill._band = lambda data: played.append(data)
+    skill._music = None
+    skill.handle_play(say("play pixman"))
+    import time
+    for _ in range(20):
+        if played:
+            break
+        time.sleep(0.05)
+    assert played and played[-1]["steady"] is True and played[-1]["volume"] <= 0.15

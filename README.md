@@ -71,7 +71,7 @@ disco in the second and pop in the third – and rock while the ghosts are blue.
 In the control panel (*Pixman*, under Everyday): the game on now or the saved one, start it on the device, start over, stop – and:
 
 - **Show pictures** – on.
-- **Music from the jam band** – on, at **30 %**.
+- **Music from the jam band** – on, at **20 %**. It is background music: low, and never turned down while Emkay speaks.
 - **Layout** – `auto` (as the screen stands), `portrait` or `landscape`.
 
 ## For developers
