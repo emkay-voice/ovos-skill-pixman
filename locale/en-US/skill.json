@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-pixman.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-pixman",
+  "package_name": "ovos-skill-pixman",
+  "pip_spec": "ovos-skill-pixman",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Pixman",
+  "description": "A maze game by voice: you are Pixman, eating golden dots in a maze while ghosts hunt you. Turn by turn - you move, then the ghosts. With pictures and music. Say \"play Pixman\".",
+  "examples": [
+    "play Pixman",
+    "left",
+    "up",
+    "where are the ghosts",
+    "how many dots are left",
+    "help",
+    "stop playing"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "maze",
+    "kids",
+    "arcade"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/icon.png"
+}

@@ -1,0 +1,126 @@
+{
+ "title": "Pixman",
+ "names": [
+  "pixman",
+  "pix man",
+  "the maze game",
+  "the ghost game"
+ ],
+ "ghosts": [
+  "Blinky Bob",
+  "Misty",
+  "Gloom",
+  "Flicker"
+ ],
+ "way": {
+  "up": "up",
+  "down": "down",
+  "left": "left",
+  "right": "right"
+ },
+ "ways": {
+  "up": [
+   "up",
+   "north",
+   "upwards"
+  ],
+  "down": [
+   "down",
+   "south",
+   "downwards"
+  ],
+  "left": [
+   "left",
+   "west"
+  ],
+  "right": [
+   "right",
+   "east"
+  ],
+  "forward": [
+   "forward",
+   "forwards",
+   "straight on",
+   "ahead",
+   "on"
+  ],
+  "back": [
+   "back",
+   "backwards",
+   "turn around",
+   "around"
+  ]
+ },
+ "ghosts_q": [
+  "where are the ghosts",
+  "where is the ghost",
+  "where are they",
+  "ghosts"
+ ],
+ "dots_q": [
+  "how many dots",
+  "dots left",
+  "how many are left"
+ ],
+ "score": [
+  "score",
+  "points",
+  "how am i doing",
+  "how many lives"
+ ],
+ "where": [
+  "where am i",
+  "look",
+  "where can i go",
+  "which way"
+ ],
+ "help": [
+  "help",
+  "how do i play",
+  "what do i do"
+ ],
+ "quit": [
+  "stop playing",
+  "quit the game",
+  "i want to stop",
+  "pause the game",
+  "stop the game"
+ ],
+ "restart": [
+  "start over",
+  "from the beginning",
+  "new game"
+ ],
+ "say": {
+  "intro": "Welcome to Pixman! You are Pixman, in a maze full of golden dots. Eat them all, and watch out for the ghosts. Golden stars turn the ghosts blue for a while - then you can catch them. Say a way to go: up, down, left or right.",
+  "welcome_back": "Welcome back to Pixman.",
+  "level": "Maze {level}. {dots} dots to eat.",
+  "ways": "You can go {list}.",
+  "walked": "You go {way}, {steps} steps.",
+  "walked_dots": "You go {way} and eat {dots} dots.",
+  "wall": "There's a wall {way}.",
+  "ghost_near": "{name} is {steps} steps {way}.",
+  "ghost_blue": "{name} is blue, {steps} steps {way}.",
+  "ghosts_home": "The ghosts are all at home.",
+  "star": "A golden star! The ghosts turn blue and run. Catch them!",
+  "fading": "The star is wearing off!",
+  "eaten": "You catch {name}! Off home it flies.",
+  "caught": "Oh no, {name} caught you! {lives} lives left. Back to the start.",
+  "caught_last": "Oh no, {name} caught you - and that was your last life.",
+  "cleared": "Maze {level} cleared! You have {points} points. You get an extra life. On to the next maze.",
+  "won": "That was the last dot of the last maze - you have won, with {points} points! Well done, Pixman!",
+  "dots_left": "{dots} dots left.",
+  "dots_one": "Just one dot left!",
+  "walked_one": "You go {way} and eat a dot.",
+  "score": "You have {points} points and {lives} lives. Maze {level}, {dots} dots left.",
+  "help": "Say a way to go: up, down, left or right, or forward and back. You walk until the corridor turns. Ask where are the ghosts, or how many dots are left.",
+  "unknown": "Say a way to go: up, down, left or right.",
+  "lost": "Game over. Say play Pixman to try again.",
+  "bye": "Your game is saved. Say play Pixman to carry on.",
+  "and": "and",
+  "hud_points": "POINTS",
+  "hud_lives": "LIVES",
+  "hud_maze": "MAZE",
+  "hud_dots": "DOTS"
+ }
+}

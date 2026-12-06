@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-pixman.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-pixman",
+  "package_name": "ovos-skill-pixman",
+  "pip_spec": "ovos-skill-pixman",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Pixman",
+  "description": "Et labyrintspil med stemmen: du er Pixman og spiser gyldne prikker i en labyrint, mens spøgelserne jager dig. Tur for tur – du flytter, så flytter spøgelserne. Med billeder og musik. Sig »spil Pixman«.",
+  "examples": [
+    "spil Pixman",
+    "venstre",
+    "op",
+    "hvor er spøgelserne",
+    "hvor mange prikker er der tilbage",
+    "hjælp",
+    "stop spillet"
+  ],
+  "tags": [
+    "emkay",
+    "spil",
+    "labyrint",
+    "børn",
+    "arkade"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/icon.png"
+}

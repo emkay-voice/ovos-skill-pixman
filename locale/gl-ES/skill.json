@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-pixman.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-pixman",
+  "package_name": "ovos-skill-pixman",
+  "pip_spec": "ovos-skill-pixman",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Pixman",
+  "description": "Un xogo de labirinto coa voz: es Pixman e comes perlas douradas nun labirinto mentres as pantasmas te perseguen. Por quendas – móveste ti e despois as pantasmas. Con imaxes e música. Di «xoga a Pixman».",
+  "examples": [
+    "xoga a Pixman",
+    "esquerda",
+    "arriba",
+    "onde están as pantasmas",
+    "cantas perlas quedan",
+    "axuda",
+    "para o xogo"
+  ],
+  "tags": [
+    "emkay",
+    "xogo",
+    "labirinto",
+    "nenos",
+    "arcade"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/icon.png"
+}

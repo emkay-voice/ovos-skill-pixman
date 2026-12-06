@@ -1,0 +1,124 @@
+{
+ "title": "Pixman",
+ "names": [
+  "pixman",
+  "pix man",
+  "labyrintspelet",
+  "spökspelet"
+ ],
+ "ghosts": [
+  "Buller-Bob",
+  "Dimman",
+  "Skuggan",
+  "Flimmer"
+ ],
+ "way": {
+  "up": "upp",
+  "down": "ner",
+  "left": "åt vänster",
+  "right": "åt höger"
+ },
+ "ways": {
+  "up": [
+   "upp",
+   "uppåt",
+   "norr"
+  ],
+  "down": [
+   "ner",
+   "ned",
+   "neråt",
+   "söder"
+  ],
+  "left": [
+   "vänster",
+   "väster"
+  ],
+  "right": [
+   "höger",
+   "öster"
+  ],
+  "forward": [
+   "framåt",
+   "rakt fram",
+   "vidare"
+  ],
+  "back": [
+   "tillbaka",
+   "vänd om",
+   "bakåt"
+  ]
+ },
+ "ghosts_q": [
+  "var är spökena",
+  "var är spöket",
+  "var är de",
+  "spöken"
+ ],
+ "dots_q": [
+  "hur många prickar",
+  "prickar kvar",
+  "hur många är kvar"
+ ],
+ "score": [
+  "poäng",
+  "hur många poäng",
+  "hur går det",
+  "hur många liv"
+ ],
+ "where": [
+  "var är jag",
+  "titta",
+  "vart kan jag gå",
+  "vilket håll"
+ ],
+ "help": [
+  "hjälp",
+  "hur spelar man",
+  "vad ska jag göra"
+ ],
+ "quit": [
+  "stoppa spelet",
+  "sluta spela",
+  "jag vill sluta",
+  "pausa spelet",
+  "avsluta spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel"
+ ],
+ "say": {
+  "intro": "Välkommen till Pixman! Du är Pixman, i en labyrint full av gyllene prickar. Ät upp alla, och se upp för spökena. Gyllene stjärnor gör spökena blå en stund – då kan du fånga dem. Säg ett håll: upp, ner, vänster eller höger.",
+  "welcome_back": "Välkommen tillbaka till Pixman.",
+  "level": "Labyrint {level}. {dots} prickar att äta.",
+  "ways": "Du kan gå {list}.",
+  "walked": "Du går {way}, {steps} steg.",
+  "walked_dots": "Du går {way} och äter {dots} prickar.",
+  "walked_one": "Du går {way} och äter en prick.",
+  "wall": "Det är en vägg {way}.",
+  "ghost_near": "{name} är {steps} steg {way}.",
+  "ghost_blue": "{name} är blå, {steps} steg {way}.",
+  "ghosts_home": "Spökena är alla hemma.",
+  "star": "En gyllene stjärna! Spökena blir blå och flyr. Fånga dem!",
+  "fading": "Stjärnkraften håller på att ta slut!",
+  "eaten": "Du fångar {name}! Hem flyger det.",
+  "caught": "Åh nej, {name} fångade dig! {lives} liv kvar. Tillbaka till start.",
+  "caught_last": "Åh nej, {name} fångade dig – och det var ditt sista liv.",
+  "cleared": "Labyrint {level} klar! Du har {points} poäng. Du får ett extra liv. Vidare till nästa labyrint.",
+  "won": "Det var sista pricken i sista labyrinten – du har vunnit, med {points} poäng! Bra gjort, Pixman!",
+  "dots_left": "{dots} prickar kvar.",
+  "dots_one": "Bara en prick kvar!",
+  "score": "Du har {points} poäng och {lives} liv. Labyrint {level}, {dots} prickar kvar.",
+  "help": "Säg ett håll: upp, ner, vänster eller höger, eller framåt och tillbaka. Du går tills gången svänger. Fråga var är spökena, eller hur många prickar är kvar.",
+  "unknown": "Säg ett håll: upp, ner, vänster eller höger.",
+  "lost": "Spelet är slut. Säg spela Pixman för att försöka igen.",
+  "bye": "Ditt spel är sparat. Säg spela Pixman för att fortsätta.",
+  "and": "och",
+  "hud_points": "POÄNG",
+  "hud_lives": "LIV",
+  "hud_maze": "LABYRINT",
+  "hud_dots": "PRICKAR"
+ }
+}

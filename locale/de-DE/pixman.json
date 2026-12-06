@@ -1,0 +1,127 @@
+{
+ "title": "Pixman",
+ "names": [
+  "pixman",
+  "pix man",
+  "das labyrinthspiel",
+  "labyrinthspiel",
+  "das geisterspiel",
+  "geisterspiel"
+ ],
+ "ghosts": [
+  "Poltri",
+  "Nebelchen",
+  "Schatten",
+  "Flacker"
+ ],
+ "way": {
+  "up": "nach oben",
+  "down": "nach unten",
+  "left": "nach links",
+  "right": "nach rechts"
+ },
+ "ways": {
+  "up": [
+   "oben",
+   "hoch",
+   "rauf",
+   "norden"
+  ],
+  "down": [
+   "unten",
+   "runter",
+   "süden"
+  ],
+  "left": [
+   "links",
+   "westen"
+  ],
+  "right": [
+   "rechts",
+   "osten"
+  ],
+  "forward": [
+   "vorwärts",
+   "geradeaus",
+   "weiter"
+  ],
+  "back": [
+   "zurück",
+   "umdrehen",
+   "rückwärts"
+  ]
+ },
+ "ghosts_q": [
+  "wo sind die geister",
+  "wo ist der geist",
+  "wo sind sie",
+  "geister"
+ ],
+ "dots_q": [
+  "wie viele punkte noch",
+  "wie viele perlen",
+  "perlen übrig",
+  "wie viele sind noch da"
+ ],
+ "score": [
+  "punktestand",
+  "wie viele punkte habe ich",
+  "wie läuft es",
+  "wie viele leben"
+ ],
+ "where": [
+  "wo bin ich",
+  "schau",
+  "wohin kann ich gehen",
+  "welcher weg"
+ ],
+ "help": [
+  "hilfe",
+  "wie spielt man",
+  "was soll ich tun"
+ ],
+ "quit": [
+  "spiel beenden",
+  "hör auf zu spielen",
+  "ich will aufhören",
+  "pause machen",
+  "stopp das spiel"
+ ],
+ "restart": [
+  "von vorne",
+  "neu anfangen",
+  "neues spiel"
+ ],
+ "say": {
+  "intro": "Willkommen bei Pixman! Du bist Pixman, in einem Labyrinth voller goldener Perlen. Friss sie alle, und pass auf die Geister auf. Goldene Sterne machen die Geister eine Weile blau – dann kannst du sie fangen. Sag eine Richtung: oben, unten, links oder rechts.",
+  "welcome_back": "Willkommen zurück bei Pixman.",
+  "level": "Labyrinth {level}. {dots} Perlen zu fressen.",
+  "ways": "Du kannst {list} gehen.",
+  "walked": "Du gehst {way}, {steps} Schritte.",
+  "walked_dots": "Du gehst {way} und frisst {dots} Perlen.",
+  "walked_one": "Du gehst {way} und frisst eine Perle.",
+  "wall": "Da ist eine Wand, {way} geht es nicht.",
+  "ghost_near": "{name} ist {steps} Schritte {way}.",
+  "ghost_blue": "{name} ist blau, {steps} Schritte {way}.",
+  "ghosts_home": "Die Geister sind alle zu Hause.",
+  "star": "Ein goldener Stern! Die Geister werden blau und fliehen. Fang sie!",
+  "fading": "Die Sternenkraft lässt nach!",
+  "eaten": "Du fängst {name}! Ab nach Hause.",
+  "caught": "Oh nein, {name} hat dich erwischt! Noch {lives} Leben. Zurück zum Start.",
+  "caught_last": "Oh nein, {name} hat dich erwischt – und das war dein letztes Leben.",
+  "cleared": "Labyrinth {level} geschafft! Du hast {points} Punkte. Du bekommst ein Extraleben. Weiter zum nächsten Labyrinth.",
+  "won": "Das war die letzte Perle im letzten Labyrinth – du hast gewonnen, mit {points} Punkten! Super, Pixman!",
+  "dots_left": "Noch {dots} Perlen.",
+  "dots_one": "Nur noch eine Perle!",
+  "score": "Du hast {points} Punkte und {lives} Leben. Labyrinth {level}, noch {dots} Perlen.",
+  "help": "Sag eine Richtung: oben, unten, links oder rechts, oder vorwärts und zurück. Du gehst, bis der Gang abbiegt. Frag wo sind die Geister, oder wie viele Perlen noch da sind.",
+  "unknown": "Sag eine Richtung: oben, unten, links oder rechts.",
+  "lost": "Das Spiel ist aus. Sag spiel Pixman, um es nochmal zu versuchen.",
+  "bye": "Dein Spiel ist gespeichert. Sag spiel Pixman, um weiterzuspielen.",
+  "and": "und",
+  "hud_points": "PUNKTE",
+  "hud_lives": "LEBEN",
+  "hud_maze": "LABYRINTH",
+  "hud_dots": "PERLEN"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "title": "Pixman",
+ "names": [
+  "pixman",
+  "pix man",
+  "o jogo do labirinto",
+  "jogo do labirinto",
+  "o jogo dos fantasmas",
+  "jogo dos fantasmas"
+ ],
+ "ghosts": [
+  "Bubu Bob",
+  "Neblina",
+  "Sombrinha",
+  "Pisca"
+ ],
+ "way": {
+  "up": "para cima",
+  "down": "para baixo",
+  "left": "para a esquerda",
+  "right": "para a direita"
+ },
+ "ways": {
+  "up": [
+   "cima",
+   "sobe",
+   "norte"
+  ],
+  "down": [
+   "baixo",
+   "desce",
+   "sul"
+  ],
+  "left": [
+   "esquerda",
+   "oeste"
+  ],
+  "right": [
+   "direita",
+   "leste"
+  ],
+  "forward": [
+   "em frente",
+   "adiante",
+   "reto",
+   "segue"
+  ],
+  "back": [
+   "para trás",
+   "trás",
+   "volta",
+   "dá meia volta"
+  ]
+ },
+ "ghosts_q": [
+  "onde estão os fantasmas",
+  "onde está o fantasma",
+  "onde eles estão",
+  "fantasmas"
+ ],
+ "dots_q": [
+  "quantas pérolas",
+  "pérolas faltam",
+  "quantas faltam"
+ ],
+ "score": [
+  "pontuação",
+  "quantos pontos",
+  "como estou a ir",
+  "quantas vidas"
+ ],
+ "where": [
+  "onde estou",
+  "olha",
+  "por onde posso ir",
+  "que caminho"
+ ],
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que faço"
+ ],
+ "quit": [
+  "para o jogo",
+  "parar de jogar",
+  "quero parar",
+  "pausa o jogo",
+  "sair do jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "do início",
+  "jogo novo",
+  "do começo"
+ ],
+ "say": {
+  "intro": "Bem-vindo ao Pixman! És o Pixman, num labirinto cheio de pérolas douradas. Come-as todas, e cuidado com os fantasmas. As estrelas douradas deixam os fantasmas azuis por um tempo – aí podes apanhá-los. Diz uma direção: cima, baixo, esquerda ou direita.",
+  "welcome_back": "Bem-vindo de volta ao Pixman.",
+  "level": "Labirinto {level}. {dots} pérolas para comer.",
+  "ways": "Podes ir {list}.",
+  "walked": "Vais {way}, {steps} passos.",
+  "walked_dots": "Vais {way} e comes {dots} pérolas.",
+  "walked_one": "Vais {way} e comes uma pérola.",
+  "wall": "Há uma parede, não podes ir {way}.",
+  "ghost_near": "{name} está a {steps} passos, {way}.",
+  "ghost_blue": "{name} está azul, a {steps} passos, {way}.",
+  "ghosts_home": "Os fantasmas estão todos em casa.",
+  "star": "Uma estrela dourada! Os fantasmas ficam azuis e fogem. Apanha-os!",
+  "fading": "O poder da estrela está acabando!",
+  "eaten": "Apanhas {name}! Lá vai ele voando para casa.",
+  "caught": "Ah não, {name} apanhou-te! Restam {lives} vidas. De volta ao início.",
+  "caught_last": "Ah não, {name} apanhou-te – e essa era a sua última vida.",
+  "cleared": "Labirinto {level} concluído! Tens {points} pontos. Ganhas uma vida extra. Vamos ao próximo labirinto.",
+  "won": "Essa era a última pérola do último labirinto – venceste, com {points} pontos! Muito bem, Pixman!",
+  "dots_left": "Faltam {dots} pérolas.",
+  "dots_one": "Só falta uma pérola!",
+  "score": "Tens {points} pontos e {lives} vidas. Labirinto {level}, faltam {dots} pérolas.",
+  "help": "Diz uma direção: cima, baixo, esquerda ou direita, ou em frente e para trás. Andas até o corredor virar. Pergunta onde estão os fantasmas, ou quantas pérolas faltam.",
+  "unknown": "Diz uma direção: cima, baixo, esquerda ou direita.",
+  "lost": "Fim de jogo. Diz jogar Pixman para tentar de novo.",
+  "bye": "O teu jogo está salvo. Diz jogar Pixman para continuar.",
+  "and": "e",
+  "hud_points": "PONTOS",
+  "hud_lives": "VIDAS",
+  "hud_maze": "LABIRINTO",
+  "hud_dots": "PÉROLAS"
+ }
+}

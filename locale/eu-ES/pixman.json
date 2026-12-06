@@ -1,0 +1,126 @@
+{
+ "title": "Pixman",
+ "names": [
+  "pixman",
+  "pix man",
+  "labirinto jokoa",
+  "mamu jokoa",
+  "mamuen jokoa"
+ ],
+ "ghosts": [
+  "Burrunba Bob",
+  "Lainotxo",
+  "Itzaltxo",
+  "Distiratxo"
+ ],
+ "way": {
+  "up": "gora",
+  "down": "behera",
+  "left": "ezkerrera",
+  "right": "eskuinera"
+ },
+ "ways": {
+  "up": [
+   "gora",
+   "goian",
+   "iparra"
+  ],
+  "down": [
+   "behera",
+   "behean",
+   "hegoa"
+  ],
+  "left": [
+   "ezkerrera",
+   "ezker",
+   "ezkerra"
+  ],
+  "right": [
+   "eskuinera",
+   "eskuin",
+   "eskuina"
+  ],
+  "forward": [
+   "aurrera",
+   "zuzen",
+   "jarraitu"
+  ],
+  "back": [
+   "atzera",
+   "buelta eman",
+   "itzuli"
+  ]
+ },
+ "ghosts_q": [
+  "non daude mamuak",
+  "non dago mamua",
+  "non daude",
+  "mamuak"
+ ],
+ "dots_q": [
+  "zenbat perla",
+  "perlak geratzen",
+  "zenbat geratzen dira"
+ ],
+ "score": [
+  "puntuazioa",
+  "zenbat puntu",
+  "nola noa",
+  "zenbat bizitza"
+ ],
+ "where": [
+  "non nago",
+  "begiratu",
+  "nora joan naiteke",
+  "zein bide"
+ ],
+ "help": [
+  "laguntza",
+  "nola jokatzen da",
+  "zer egin behar dut"
+ ],
+ "quit": [
+  "gelditu jokoa",
+  "utzi jolasteari",
+  "gelditu nahi dut",
+  "pausa jokoa",
+  "irten jokotik"
+ ],
+ "restart": [
+  "hasi berriro",
+  "hasieratik",
+  "joko berria"
+ ],
+ "say": {
+  "intro": "Ongi etorri Pixmanera! Zu Pixman zara, urrezko perlaz betetako labirinto batean. Jan guztiak, eta kontuz mamuekin. Urrezko izarrek mamuak urdin bihurtzen dituzte denbora batez – orduan harrapa ditzakezu. Esan norabide bat: gora, behera, ezkerrera edo eskuinera.",
+  "welcome_back": "Ongi etorri berriro Pixmanera.",
+  "level": "{level}. labirintoa. {dots} perla jateko.",
+  "ways": "Joan zaitezke: {list}.",
+  "walked": "Mugitu zara {way}: {steps} urrats.",
+  "walked_dots": "Mugitu zara {way} eta {dots} perla jan dituzu.",
+  "walked_one": "Mugitu zara {way} eta perla bat jan duzu.",
+  "wall": "Horma bat dago, ezin zara joan {way}.",
+  "ghost_near": "{name}: {steps} urrats, {way}.",
+  "ghost_blue": "{name} urdin dago: {steps} urrats, {way}.",
+  "ghosts_home": "Mamu guztiak etxean daude.",
+  "star": "Urrezko izar bat! Mamuak urdin bihurtu eta ihes egiten dute. Harrapa itzazu!",
+  "fading": "Izarraren indarra amaitzen ari da!",
+  "eaten": "{name} harrapatu duzu! Etxera doa hegan.",
+  "caught": "Ai ez, {name}k harrapatu zaitu! {lives} bizitza geratzen zaizkizu. Hasierara itzuli.",
+  "caught_last": "Ai ez, {name}k harrapatu zaitu – eta zure azken bizitza zen.",
+  "cleared": "{level}. labirintoa gaindituta! {points} puntu dituzu. Bizitza bat gehiago irabazi duzu. Hurrengo labirintora.",
+  "won": "Azken labirintoko azken perla zen – irabazi duzu, {points} puntuz! Oso ondo, Pixman!",
+  "dots_left": "{dots} perla geratzen dira.",
+  "dots_one": "Perla bakarra geratzen da!",
+  "score": "{points} puntu eta {lives} bizitza dituzu. {level}. labirintoa, {dots} perla geratzen dira.",
+  "help": "Esan norabide bat: gora, behera, ezkerrera edo eskuinera, edo aurrera eta atzera. Korridoreak biratu arte ibiltzen zara. Galdetu non daude mamuak, edo zenbat perla geratzen diren.",
+  "unknown": "Esan norabide bat: gora, behera, ezkerrera edo eskuinera.",
+  "lost": "Jokoa amaitu da. Esan jokatu Pixman berriro saiatzeko.",
+  "bye": "Zure jokoa gordeta dago. Esan jokatu Pixman jarraitzeko.",
+  "and": "eta",
+  "hud_points": "PUNTUAK",
+  "hud_lives": "BIZITZAK",
+  "hud_maze": "LABIRINTOA",
+  "hud_dots": "PERLAK"
+ }
+}

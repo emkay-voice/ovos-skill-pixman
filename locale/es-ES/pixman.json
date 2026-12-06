@@ -1,0 +1,124 @@
+{
+ "title": "Pixman",
+ "names": [
+  "pixman",
+  "pix man",
+  "el juego del laberinto",
+  "juego del laberinto",
+  "el juego de los fantasmas",
+  "juego de los fantasmas"
+ ],
+ "ghosts": [
+  "Bubú Bob",
+  "Neblina",
+  "Sombrita",
+  "Parpadeo"
+ ],
+ "way": {
+  "up": "hacia arriba",
+  "down": "hacia abajo",
+  "left": "a la izquierda",
+  "right": "a la derecha"
+ },
+ "ways": {
+  "up": [
+   "arriba",
+   "sube",
+   "norte"
+  ],
+  "down": [
+   "abajo",
+   "baja",
+   "sur"
+  ],
+  "left": [
+   "izquierda",
+   "oeste"
+  ],
+  "right": [
+   "derecha"
+  ],
+  "forward": [
+   "adelante",
+   "recto",
+   "sigue"
+  ],
+  "back": [
+   "atrás",
+   "vuelve",
+   "date la vuelta"
+  ]
+ },
+ "ghosts_q": [
+  "dónde están los fantasmas",
+  "dónde está el fantasma",
+  "dónde están",
+  "fantasmas"
+ ],
+ "dots_q": [
+  "cuántas perlas",
+  "perlas quedan",
+  "cuántas quedan"
+ ],
+ "score": [
+  "puntuación",
+  "cuántos puntos",
+  "cómo voy",
+  "cuántas vidas"
+ ],
+ "where": [
+  "dónde estoy",
+  "mira",
+  "por dónde puedo ir",
+  "qué camino"
+ ],
+ "help": [
+  "ayuda",
+  "cómo se juega",
+  "qué tengo que hacer"
+ ],
+ "quit": [
+  "para el juego",
+  "deja de jugar",
+  "quiero parar",
+  "pausa el juego",
+  "sal del juego"
+ ],
+ "restart": [
+  "empieza de nuevo",
+  "desde el principio",
+  "partida nueva"
+ ],
+ "say": {
+  "intro": "¡Bienvenido a Pixman! Eres Pixman, en un laberinto lleno de perlas doradas. Cómetelas todas, y cuidado con los fantasmas. Las estrellas doradas vuelven azules a los fantasmas un rato – entonces puedes atraparlos. Di una dirección: arriba, abajo, izquierda o derecha.",
+  "welcome_back": "Bienvenido de nuevo a Pixman.",
+  "level": "Laberinto {level}. {dots} perlas para comer.",
+  "ways": "Puedes ir {list}.",
+  "walked": "Vas {way}, {steps} pasos.",
+  "walked_dots": "Vas {way} y te comes {dots} perlas.",
+  "walked_one": "Vas {way} y te comes una perla.",
+  "wall": "Hay una pared, no puedes ir {way}.",
+  "ghost_near": "{name} está a {steps} pasos, {way}.",
+  "ghost_blue": "{name} está azul, a {steps} pasos, {way}.",
+  "ghosts_home": "Los fantasmas están todos en casa.",
+  "star": "¡Una estrella dorada! Los fantasmas se vuelven azules y huyen. ¡Atrápalos!",
+  "fading": "¡El poder de la estrella se acaba!",
+  "eaten": "¡Atrapas a {name}! Se va volando a casa.",
+  "caught": "¡Oh no, {name} te ha atrapado! Te quedan {lives} vidas. Vuelta a la salida.",
+  "caught_last": "Oh no, {name} te ha atrapado – y era tu última vida.",
+  "cleared": "¡Laberinto {level} superado! Tienes {points} puntos. Ganas una vida extra. Al siguiente laberinto.",
+  "won": "Era la última perla del último laberinto – ¡has ganado, con {points} puntos! ¡Muy bien, Pixman!",
+  "dots_left": "Quedan {dots} perlas.",
+  "dots_one": "¡Solo queda una perla!",
+  "score": "Tienes {points} puntos y {lives} vidas. Laberinto {level}, quedan {dots} perlas.",
+  "help": "Di una dirección: arriba, abajo, izquierda o derecha, o adelante y atrás. Caminas hasta que el pasillo gira. Pregunta dónde están los fantasmas, o cuántas perlas quedan.",
+  "unknown": "Di una dirección: arriba, abajo, izquierda o derecha.",
+  "lost": "Se acabó la partida. Di juega a Pixman para intentarlo otra vez.",
+  "bye": "Tu partida está guardada. Di juega a Pixman para seguir.",
+  "and": "y",
+  "hud_points": "PUNTOS",
+  "hud_lives": "VIDAS",
+  "hud_maze": "LABERINTO",
+  "hud_dots": "PERLAS"
+ }
+}

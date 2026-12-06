@@ -1,0 +1,124 @@
+{
+ "title": "Pixman",
+ "names": [
+  "pixman",
+  "pix man",
+  "labyrintspillet",
+  "spøgelsesspillet"
+ ],
+ "ghosts": [
+  "Bulder-Bob",
+  "Tåge",
+  "Skygge",
+  "Flimmer"
+ ],
+ "way": {
+  "up": "op",
+  "down": "ned",
+  "left": "til venstre",
+  "right": "til højre"
+ },
+ "ways": {
+  "up": [
+   "op",
+   "opad",
+   "nord"
+  ],
+  "down": [
+   "ned",
+   "nedad",
+   "syd"
+  ],
+  "left": [
+   "venstre",
+   "vest"
+  ],
+  "right": [
+   "højre",
+   "øst"
+  ],
+  "forward": [
+   "frem",
+   "fremad",
+   "ligeud",
+   "videre"
+  ],
+  "back": [
+   "tilbage",
+   "vend om",
+   "baglæns"
+  ]
+ },
+ "ghosts_q": [
+  "hvor er spøgelserne",
+  "hvor er spøgelset",
+  "hvor er de",
+  "spøgelser"
+ ],
+ "dots_q": [
+  "hvor mange prikker",
+  "prikker tilbage",
+  "hvor mange er der tilbage"
+ ],
+ "score": [
+  "point",
+  "hvor mange point",
+  "hvordan går det",
+  "hvor mange liv"
+ ],
+ "where": [
+  "hvor er jeg",
+  "kig",
+  "hvor kan jeg gå",
+  "hvilken vej"
+ ],
+ "help": [
+  "hjælp",
+  "hvordan spiller man",
+  "hvad skal jeg gøre"
+ ],
+ "quit": [
+  "stop spillet",
+  "stop med at spille",
+  "jeg vil stoppe",
+  "hold pause",
+  "afslut spillet"
+ ],
+ "restart": [
+  "start forfra",
+  "forfra",
+  "nyt spil"
+ ],
+ "say": {
+  "intro": "Velkommen til Pixman! Du er Pixman, i en labyrint fuld af gyldne prikker. Spis dem alle sammen, og pas på spøgelserne. Gyldne stjerner gør spøgelserne blå et stykke tid – så kan du fange dem. Sig en vej: op, ned, venstre eller højre.",
+  "welcome_back": "Velkommen tilbage til Pixman.",
+  "level": "Labyrint {level}. {dots} prikker at spise.",
+  "ways": "Du kan gå {list}.",
+  "walked": "Du går {way}, {steps} skridt.",
+  "walked_dots": "Du går {way} og spiser {dots} prikker.",
+  "walked_one": "Du går {way} og spiser en prik.",
+  "wall": "Der er en mur {way}.",
+  "ghost_near": "{name} er {steps} skridt {way}.",
+  "ghost_blue": "{name} er blå, {steps} skridt {way}.",
+  "ghosts_home": "Spøgelserne er alle sammen hjemme.",
+  "star": "En gylden stjerne! Spøgelserne bliver blå og flygter. Fang dem!",
+  "fading": "Stjernekraften er ved at slippe op!",
+  "eaten": "Du fanger {name}! Hjem flyver det.",
+  "caught": "Åh nej, {name} fangede dig! {lives} liv tilbage. Tilbage til start.",
+  "caught_last": "Åh nej, {name} fangede dig – og det var dit sidste liv.",
+  "cleared": "Labyrint {level} klaret! Du har {points} point. Du får et ekstra liv. Videre til næste labyrint.",
+  "won": "Det var den sidste prik i den sidste labyrint – du har vundet, med {points} point! Godt gået, Pixman!",
+  "dots_left": "{dots} prikker tilbage.",
+  "dots_one": "Kun én prik tilbage!",
+  "score": "Du har {points} point og {lives} liv. Labyrint {level}, {dots} prikker tilbage.",
+  "help": "Sig en vej: op, ned, venstre eller højre, eller frem og tilbage. Du går, til gangen drejer. Spørg hvor er spøgelserne, eller hvor mange prikker er der tilbage.",
+  "unknown": "Sig en vej: op, ned, venstre eller højre.",
+  "lost": "Spillet er slut. Sig spil Pixman for at prøve igen.",
+  "bye": "Dit spil er gemt. Sig spil Pixman for at fortsætte.",
+  "and": "og",
+  "hud_points": "POINT",
+  "hud_lives": "LIV",
+  "hud_maze": "LABYRINT",
+  "hud_dots": "PRIKKER"
+ }
+}

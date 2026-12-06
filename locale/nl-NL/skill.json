@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-pixman.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-pixman",
+  "package_name": "ovos-skill-pixman",
+  "pip_spec": "ovos-skill-pixman",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Pixman",
+  "description": "Een doolhofspel met je stem: jij bent Pixman en eet gouden bolletjes in een doolhof terwijl de spoken op je jagen. Beurt om beurt – jij zet, dan de spoken. Met plaatjes en muziek. Zeg „speel Pixman”.",
+  "examples": [
+    "speel Pixman",
+    "links",
+    "omhoog",
+    "waar zijn de spoken",
+    "hoeveel bolletjes zijn er nog",
+    "help",
+    "stop het spel"
+  ],
+  "tags": [
+    "emkay",
+    "spel",
+    "doolhof",
+    "kinderen",
+    "arcade"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/icon.png"
+}

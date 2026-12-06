@@ -1,0 +1,126 @@
+{
+ "title": "Pixman",
+ "names": [
+  "pixman",
+  "pix man",
+  "el joc del laberint",
+  "joc del laberint",
+  "el joc dels fantasmes",
+  "joc dels fantasmes"
+ ],
+ "ghosts": [
+  "Bubú Bob",
+  "Boirina",
+  "Ombreta",
+  "Pampalluga"
+ ],
+ "way": {
+  "up": "amunt",
+  "down": "avall",
+  "left": "a l'esquerra",
+  "right": "a la dreta"
+ },
+ "ways": {
+  "up": [
+   "amunt",
+   "dalt",
+   "puja",
+   "nord"
+  ],
+  "down": [
+   "avall",
+   "baix",
+   "baixa",
+   "sud"
+  ],
+  "left": [
+   "esquerra",
+   "oest"
+  ],
+  "right": [
+   "dreta"
+  ],
+  "forward": [
+   "endavant",
+   "recte",
+   "segueix"
+  ],
+  "back": [
+   "enrere",
+   "torna",
+   "fes mitja volta"
+  ]
+ },
+ "ghosts_q": [
+  "on són els fantasmes",
+  "on és el fantasma",
+  "on són",
+  "fantasmes"
+ ],
+ "dots_q": [
+  "quantes perles",
+  "perles queden",
+  "quantes en queden"
+ ],
+ "score": [
+  "puntuació",
+  "quants punts",
+  "com vaig",
+  "quantes vides"
+ ],
+ "where": [
+  "on soc",
+  "mira",
+  "per on puc anar",
+  "quin camí"
+ ],
+ "help": [
+  "ajuda",
+  "com es juga",
+  "què he de fer"
+ ],
+ "quit": [
+  "para el joc",
+  "deixa de jugar",
+  "vull parar",
+  "posa el joc en pausa",
+  "surt del joc"
+ ],
+ "restart": [
+  "torna a començar",
+  "des del principi",
+  "partida nova"
+ ],
+ "say": {
+  "intro": "Benvingut a Pixman! Ets en Pixman, en un laberint ple de perles daurades. Menja-te-les totes, i compte amb els fantasmes. Les estrelles daurades tornen blaus els fantasmes una estona – llavors els pots atrapar. Digues una direcció: amunt, avall, esquerra o dreta.",
+  "welcome_back": "Benvingut de nou a Pixman.",
+  "level": "Laberint {level}. {dots} perles per menjar.",
+  "ways": "Pots anar {list}.",
+  "walked": "Vas {way}, {steps} passos.",
+  "walked_dots": "Vas {way} i et menges {dots} perles.",
+  "walked_one": "Vas {way} i et menges una perla.",
+  "wall": "Hi ha una paret, no pots anar {way}.",
+  "ghost_near": "{name} és a {steps} passos, {way}.",
+  "ghost_blue": "{name} és blau, a {steps} passos, {way}.",
+  "ghosts_home": "Els fantasmes són tots a casa.",
+  "star": "Una estrella daurada! Els fantasmes es tornen blaus i fugen. Atrapa'ls!",
+  "fading": "El poder de l'estrella s'acaba!",
+  "eaten": "Atrapes en {name}! Se'n va volant a casa.",
+  "caught": "Oh no, {name} t'ha atrapat! Et queden {lives} vides. Tornes a la sortida.",
+  "caught_last": "Oh no, {name} t'ha atrapat – i era la teva última vida.",
+  "cleared": "Laberint {level} superat! Tens {points} punts. Guanyes una vida extra. Cap al laberint següent.",
+  "won": "Era l'última perla de l'últim laberint – has guanyat, amb {points} punts! Molt bé, Pixman!",
+  "dots_left": "Queden {dots} perles.",
+  "dots_one": "Només queda una perla!",
+  "score": "Tens {points} punts i {lives} vides. Laberint {level}, queden {dots} perles.",
+  "help": "Digues una direcció: amunt, avall, esquerra o dreta, o endavant i enrere. Camines fins que el passadís gira. Pregunta on són els fantasmes, o quantes perles queden.",
+  "unknown": "Digues una direcció: amunt, avall, esquerra o dreta.",
+  "lost": "S'ha acabat la partida. Digues juga a Pixman per tornar-ho a provar.",
+  "bye": "La teva partida està desada. Digues juga a Pixman per continuar.",
+  "and": "i",
+  "hud_points": "PUNTS",
+  "hud_lives": "VIDES",
+  "hud_maze": "LABERINT",
+  "hud_dots": "PERLES"
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "title": "Pixman",
+ "names": [
+  "pixman",
+  "pix man",
+  "il gioco del labirinto",
+  "gioco del labirinto",
+  "il gioco dei fantasmi",
+  "gioco dei fantasmi"
+ ],
+ "ghosts": [
+  "Bubu Bob",
+  "Nebbiolina",
+  "Ombretta",
+  "Sfarfallo"
+ ],
+ "way": {
+  "up": "in su",
+  "down": "in giù",
+  "left": "a sinistra",
+  "right": "a destra"
+ },
+ "ways": {
+  "up": [
+   "su",
+   "in alto",
+   "sopra",
+   "nord"
+  ],
+  "down": [
+   "giù",
+   "giu",
+   "in basso",
+   "sotto",
+   "sud"
+  ],
+  "left": [
+   "sinistra",
+   "ovest"
+  ],
+  "right": [
+   "destra"
+  ],
+  "forward": [
+   "avanti",
+   "dritto",
+   "continua"
+  ],
+  "back": [
+   "indietro",
+   "torna indietro",
+   "girati"
+  ]
+ },
+ "ghosts_q": [
+  "dove sono i fantasmi",
+  "dov è il fantasma",
+  "dove sono",
+  "fantasmi"
+ ],
+ "dots_q": [
+  "quante perle",
+  "perle rimaste",
+  "quante ne restano"
+ ],
+ "score": [
+  "punteggio",
+  "quanti punti",
+  "come sto andando",
+  "quante vite"
+ ],
+ "where": [
+  "dove mi trovo",
+  "guarda",
+  "dove posso andare",
+  "quale strada"
+ ],
+ "help": [
+  "aiuto",
+  "come si gioca",
+  "cosa devo fare"
+ ],
+ "quit": [
+  "ferma il gioco",
+  "smetti di giocare",
+  "voglio smettere",
+  "metti in pausa",
+  "esci dal gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "dall inizio",
+  "nuova partita"
+ ],
+ "say": {
+  "intro": "Benvenuto in Pixman! Tu sei Pixman, in un labirinto pieno di perle dorate. Mangiale tutte, e attento ai fantasmi. Le stelle dorate rendono blu i fantasmi per un po' – allora puoi acchiapparli. Di' una direzione: su, giù, sinistra o destra.",
+  "welcome_back": "Bentornato in Pixman.",
+  "level": "Labirinto {level}. {dots} perle da mangiare.",
+  "ways": "Puoi andare {list}.",
+  "walked": "Vai {way}, {steps} passi.",
+  "walked_dots": "Vai {way} e mangi {dots} perle.",
+  "walked_one": "Vai {way} e mangi una perla.",
+  "wall": "C'è un muro, non puoi andare {way}.",
+  "ghost_near": "{name} è a {steps} passi, {way}.",
+  "ghost_blue": "{name} è blu, a {steps} passi, {way}.",
+  "ghosts_home": "I fantasmi sono tutti a casa.",
+  "star": "Una stella dorata! I fantasmi diventano blu e scappano. Acchiappali!",
+  "fading": "Il potere della stella sta finendo!",
+  "eaten": "Acchiappi {name}! Vola via a casa.",
+  "caught": "Oh no, {name} ti ha preso! Ti restano {lives} vite. Si torna alla partenza.",
+  "caught_last": "Oh no, {name} ti ha preso – ed era la tua ultima vita.",
+  "cleared": "Labirinto {level} superato! Hai {points} punti. Guadagni una vita in più. Avanti col prossimo labirinto.",
+  "won": "Era l'ultima perla dell'ultimo labirinto – hai vinto, con {points} punti! Bravo, Pixman!",
+  "dots_left": "Restano {dots} perle.",
+  "dots_one": "Resta solo una perla!",
+  "score": "Hai {points} punti e {lives} vite. Labirinto {level}, restano {dots} perle.",
+  "help": "Di' una direzione: su, giù, sinistra o destra, oppure avanti e indietro. Cammini finché il corridoio gira. Chiedi dove sono i fantasmi, o quante perle restano.",
+  "unknown": "Di' una direzione: su, giù, sinistra o destra.",
+  "lost": "La partita è finita. Di' gioca a Pixman per riprovare.",
+  "bye": "La tua partita è salvata. Di' gioca a Pixman per continuare.",
+  "and": "e",
+  "hud_points": "PUNTI",
+  "hud_lives": "VITE",
+  "hud_maze": "LABIRINTO",
+  "hud_dots": "PERLE"
+ }
+}

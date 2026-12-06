@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-pixman.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-pixman",
+  "package_name": "ovos-skill-pixman",
+  "pip_spec": "ovos-skill-pixman",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Pixman",
+  "description": "Un jeu de labyrinthe à la voix : tu es Pixman et tu manges des perles dorées dans un labyrinthe pendant que les fantômes te chassent. Tour par tour – tu bouges, puis les fantômes. Avec images et musique. Dis « joue à Pixman ».",
+  "examples": [
+    "joue à Pixman",
+    "gauche",
+    "en haut",
+    "où sont les fantômes",
+    "combien il reste de perles",
+    "aide",
+    "arrête le jeu"
+  ],
+  "tags": [
+    "emkay",
+    "jeu",
+    "labyrinthe",
+    "enfants",
+    "arcade"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/icon.png"
+}

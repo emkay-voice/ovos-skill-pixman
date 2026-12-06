@@ -1,0 +1,127 @@
+{
+ "title": "Pixman",
+ "names": [
+  "pixman",
+  "pix man",
+  "het doolhofspel",
+  "doolhofspel",
+  "het spokenspel",
+  "spokenspel"
+ ],
+ "ghosts": [
+  "Bonkie Bob",
+  "Mistig",
+  "Schim",
+  "Flikker"
+ ],
+ "way": {
+  "up": "omhoog",
+  "down": "omlaag",
+  "left": "naar links",
+  "right": "naar rechts"
+ },
+ "ways": {
+  "up": [
+   "omhoog",
+   "boven",
+   "naar boven",
+   "noord"
+  ],
+  "down": [
+   "omlaag",
+   "beneden",
+   "naar beneden",
+   "zuid"
+  ],
+  "left": [
+   "links",
+   "west"
+  ],
+  "right": [
+   "rechts",
+   "oost"
+  ],
+  "forward": [
+   "vooruit",
+   "rechtdoor",
+   "verder"
+  ],
+  "back": [
+   "terug",
+   "omdraaien",
+   "achteruit"
+  ]
+ },
+ "ghosts_q": [
+  "waar zijn de spoken",
+  "waar is het spook",
+  "waar zijn ze",
+  "spoken"
+ ],
+ "dots_q": [
+  "hoeveel bolletjes",
+  "bolletjes over",
+  "hoeveel zijn er nog"
+ ],
+ "score": [
+  "score",
+  "hoeveel punten",
+  "hoe gaat het",
+  "hoeveel levens"
+ ],
+ "where": [
+  "waar ben ik",
+  "kijk",
+  "waar kan ik heen",
+  "welke kant"
+ ],
+ "help": [
+  "help",
+  "hoe speel je het",
+  "wat moet ik doen"
+ ],
+ "quit": [
+  "stop het spel",
+  "stoppen met spelen",
+  "ik wil stoppen",
+  "pauzeer het spel",
+  "sluit het spel af"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "vanaf het begin",
+  "nieuw spel"
+ ],
+ "say": {
+  "intro": "Welkom bij Pixman! Jij bent Pixman, in een doolhof vol gouden bolletjes. Eet ze allemaal op, en pas op voor de spoken. Gouden sterren maken de spoken een tijdje blauw – dan kun je ze vangen. Zeg een richting: omhoog, omlaag, links of rechts.",
+  "welcome_back": "Welkom terug bij Pixman.",
+  "level": "Doolhof {level}. {dots} bolletjes om op te eten.",
+  "ways": "Je kunt {list}.",
+  "walked": "Je gaat {way}, {steps} stappen.",
+  "walked_dots": "Je gaat {way} en eet {dots} bolletjes.",
+  "walked_one": "Je gaat {way} en eet een bolletje.",
+  "wall": "Daar is een muur, {way} kan niet.",
+  "ghost_near": "{name} is {steps} stappen {way}.",
+  "ghost_blue": "{name} is blauw, {steps} stappen {way}.",
+  "ghosts_home": "De spoken zijn allemaal thuis.",
+  "star": "Een gouden ster! De spoken worden blauw en vluchten. Vang ze!",
+  "fading": "De sterrenkracht raakt op!",
+  "eaten": "Je vangt {name}! Naar huis vliegt het.",
+  "caught": "O nee, {name} heeft je gepakt! Nog {lives} levens. Terug naar het begin.",
+  "caught_last": "O nee, {name} heeft je gepakt – en dat was je laatste leven.",
+  "cleared": "Doolhof {level} gehaald! Je hebt {points} punten. Je krijgt een extra leven. Door naar het volgende doolhof.",
+  "won": "Dat was het laatste bolletje in het laatste doolhof – je hebt gewonnen, met {points} punten! Goed gedaan, Pixman!",
+  "dots_left": "Nog {dots} bolletjes.",
+  "dots_one": "Nog maar één bolletje!",
+  "score": "Je hebt {points} punten en {lives} levens. Doolhof {level}, nog {dots} bolletjes.",
+  "help": "Zeg een richting: omhoog, omlaag, links of rechts, of vooruit en terug. Je loopt tot de gang afslaat. Vraag waar zijn de spoken, of hoeveel bolletjes er nog zijn.",
+  "unknown": "Zeg een richting: omhoog, omlaag, links of rechts.",
+  "lost": "Het spel is voorbij. Zeg speel Pixman om het opnieuw te proberen.",
+  "bye": "Je spel is bewaard. Zeg speel Pixman om verder te gaan.",
+  "and": "en",
+  "hud_points": "PUNTEN",
+  "hud_lives": "LEVENS",
+  "hud_maze": "DOOLHOF",
+  "hud_dots": "BOLLETJES"
+ }
+}

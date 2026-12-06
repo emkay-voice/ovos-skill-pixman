@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-pixman.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-pixman",
+  "package_name": "ovos-skill-pixman",
+  "pip_spec": "ovos-skill-pixman",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Pixman",
+  "description": "Ahotsezko labirinto jokoa: Pixman zara eta urrezko perlak jaten dituzu labirinto batean, mamuek zure atzetik dabiltzan bitartean. Txandaka – zu mugitzen zara, gero mamuak. Irudiekin eta musikarekin. Esan «jokatu Pixman».",
+  "examples": [
+    "jokatu Pixman",
+    "ezkerrera",
+    "gora",
+    "non daude mamuak",
+    "zenbat perla geratzen dira",
+    "laguntza",
+    "gelditu jokoa"
+  ],
+  "tags": [
+    "emkay",
+    "jokoa",
+    "labirintoa",
+    "haurrak",
+    "arkadea"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/icon.png"
+}

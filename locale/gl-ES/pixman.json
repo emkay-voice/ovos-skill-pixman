@@ -1,0 +1,125 @@
+{
+ "title": "Pixman",
+ "names": [
+  "pixman",
+  "pix man",
+  "o xogo do labirinto",
+  "xogo do labirinto",
+  "o xogo das pantasmas",
+  "xogo das pantasmas"
+ ],
+ "ghosts": [
+  "Bubú Bob",
+  "Brétema",
+  "Sombriña",
+  "Escintila"
+ ],
+ "way": {
+  "up": "cara arriba",
+  "down": "cara abaixo",
+  "left": "á esquerda",
+  "right": "á dereita"
+ },
+ "ways": {
+  "up": [
+   "arriba",
+   "sube",
+   "norte"
+  ],
+  "down": [
+   "abaixo",
+   "baixa",
+   "sur"
+  ],
+  "left": [
+   "esquerda",
+   "oeste"
+  ],
+  "right": [
+   "dereita",
+   "leste"
+  ],
+  "forward": [
+   "adiante",
+   "recto",
+   "segue"
+  ],
+  "back": [
+   "atrás",
+   "volve",
+   "dá a volta"
+  ]
+ },
+ "ghosts_q": [
+  "onde están as pantasmas",
+  "onde está a pantasma",
+  "onde están",
+  "pantasmas"
+ ],
+ "dots_q": [
+  "cantas perlas",
+  "perlas quedan",
+  "cantas quedan"
+ ],
+ "score": [
+  "puntuación",
+  "cantos puntos",
+  "como vou",
+  "cantas vidas"
+ ],
+ "where": [
+  "onde estou",
+  "mira",
+  "por onde podo ir",
+  "que camiño"
+ ],
+ "help": [
+  "axuda",
+  "como se xoga",
+  "que teño que facer"
+ ],
+ "quit": [
+  "para o xogo",
+  "deixa de xogar",
+  "quero parar",
+  "pausa o xogo",
+  "sae do xogo"
+ ],
+ "restart": [
+  "comeza de novo",
+  "desde o principio",
+  "partida nova"
+ ],
+ "say": {
+  "intro": "Benvido a Pixman! Es Pixman, nun labirinto cheo de perlas douradas. Cómeas todas, e coidado coas pantasmas. As estrelas douradas volven azuis as pantasmas un anaco – entón podes collelas. Di unha dirección: arriba, abaixo, esquerda ou dereita.",
+  "welcome_back": "Benvido de novo a Pixman.",
+  "level": "Labirinto {level}. {dots} perlas para comer.",
+  "ways": "Podes ir {list}.",
+  "walked": "Vas {way}, {steps} pasos.",
+  "walked_dots": "Vas {way} e comes {dots} perlas.",
+  "walked_one": "Vas {way} e comes unha perla.",
+  "wall": "Hai unha parede, non podes ir {way}.",
+  "ghost_near": "{name} está a {steps} pasos, {way}.",
+  "ghost_blue": "{name} está azul, a {steps} pasos, {way}.",
+  "ghosts_home": "As pantasmas están todas na casa.",
+  "star": "Unha estrela dourada! As pantasmas vólvense azuis e foxen. Cólleas!",
+  "fading": "O poder da estrela acábase!",
+  "eaten": "Collas a {name}! Vai voando para a casa.",
+  "caught": "Ai non, {name} colleute! Quédanche {lives} vidas. Volta á saída.",
+  "caught_last": "Ai non, {name} colleute – e era a túa última vida.",
+  "cleared": "Labirinto {level} superado! Tes {points} puntos. Gañas unha vida extra. Ao seguinte labirinto.",
+  "won": "Era a última perla do último labirinto – gañaches, con {points} puntos! Moi ben, Pixman!",
+  "dots_left": "Quedan {dots} perlas.",
+  "dots_one": "Só queda unha perla!",
+  "score": "Tes {points} puntos e {lives} vidas. Labirinto {level}, quedan {dots} perlas.",
+  "help": "Di unha dirección: arriba, abaixo, esquerda ou dereita, ou adiante e atrás. Camiñas ata que o corredor xira. Pregunta onde están as pantasmas, ou cantas perlas quedan.",
+  "unknown": "Di unha dirección: arriba, abaixo, esquerda ou dereita.",
+  "lost": "Acabouse a partida. Di xoga a Pixman para tentalo outra vez.",
+  "bye": "A túa partida está gardada. Di xoga a Pixman para seguir.",
+  "and": "e",
+  "hud_points": "PUNTOS",
+  "hud_lives": "VIDAS",
+  "hud_maze": "LABIRINTO",
+  "hud_dots": "PERLAS"
+ }
+}
