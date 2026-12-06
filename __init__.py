@@ -36,7 +36,7 @@ from .engine import Game, new_game, normalize
 from .picture import compose, data_url
 
 ICON = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/icon.png"
-DEFAULTS = {"music": True, "music_volume": 30, "pictures": True}
+DEFAULTS = {"music": True, "music_volume": 30, "pictures": True, "layout": "auto"}
 #: the band, maze by maze - and faster while the ghosts are blue
 MUSIC = [{"style": "funk", "tempo": 104, "parts": ["drums", "bass", "guitar", "organ"]},
          {"style": "disco", "tempo": 116, "parts": ["drums", "bass", "strings", "piano"]},
@@ -59,6 +59,7 @@ class PixmanSkill(OVOSCommonPlaybackSkill):
     def __init__(self, *args, **kwargs):
         self.game = None               # the Game while one is on
         self._music = None
+        self._orientation = None       # "portrait" or "landscape", as the screen says
         kwargs.setdefault("supported_media", list(MediaType))
         kwargs.setdefault("skill_voc_filename", "pixman_skill")
         kwargs.setdefault("skill_icon", ICON)
@@ -66,10 +67,39 @@ class PixmanSkill(OVOSCommonPlaybackSkill):
                          resume_handler=self._ocp_resume, **kwargs)
 
     def initialize(self):
+        self.add_event("ovos.phal.sensor", self.handle_sensor)
+        threading.Thread(target=self._ask_orientation, daemon=True).start()
         try:
             self.register_ocp_keyword(MediaType.GAME, "game_name", self._words()["names"] + [self._words()["title"]])
         except Exception as e:                      # an older OCP, or none
             self.log.debug(f"no OCP keywords: {e}")
+
+    # -- the screen: standing or lying -----------------------------------------
+
+    def _ask_orientation(self):
+        """Emkay's browser tells which way the screen stands (ovos-phal-plugin-browser)."""
+        answer = self.bus.wait_for_response(
+            Message("ovos.phal.sensor.get", {"sensor_ids": ["screen_orientation"]}),
+            "ovos.phal.sensor.get.response", timeout=3)
+        reading = ((answer.data.get("sensors") or {}).get("screen_orientation") or {}) if answer else {}
+        if reading.get("state") in ("portrait", "landscape"):
+            self._orientation = reading["state"]
+
+    def handle_sensor(self, message):
+        data = message.data or {}
+        if data.get("sensor_id") == "screen_orientation" and data.get("state") in ("portrait", "landscape"):
+            changed = data["state"] != self._orientation
+            self._orientation = data["state"]
+            if changed and self.game:
+                self.game.turned = self._portrait()
+                self._show()
+
+    def _portrait(self):
+        """A standing screen: set so, or (auto) the screen says it stands."""
+        layout = self._setting("layout")
+        if layout in ("portrait", "landscape"):
+            return layout == "portrait"
+        return self._orientation == "portrait"
 
     # -- settings and texts --------------------------------------------------
 
@@ -127,10 +157,10 @@ class PixmanSkill(OVOSCommonPlaybackSkill):
         saved = None if fresh else (self._load_game() or self._synced_game())
         words = self._words()
         if saved and not saved.get("won") and not saved.get("lost"):
-            self.game = Game(saved, words)
+            self.game = Game(saved, words, turned=self._portrait())
             opening = self._say("welcome_back") + " " + self.game.describe()
         else:
-            self.game = Game(new_game(), words)
+            self.game = Game(new_game(), words, turned=self._portrait())
             opening = self._say("intro") + " " + self.game.describe()
         self._show()
         self._play_music()
@@ -167,6 +197,7 @@ class PixmanSkill(OVOSCommonPlaybackSkill):
             return
         game = self.game
         game.words = self._words()
+        game.turned = self._portrait()
         answer = game.handle(utterance)
         self._show()
         if game.g["won"]:
@@ -256,7 +287,7 @@ class PixmanSkill(OVOSCommonPlaybackSkill):
         if not self.game or not self._setting("pictures"):
             return
         words = self.game.words
-        self.gui["image"] = data_url(compose(self.game.g, words, words["title"]))
+        self.gui["image"] = data_url(compose(self.game.g, words, words["title"], portrait=self._portrait()))
         self.gui["title"] = words["title"]
         self.gui["caption"] = ""
         self.gui["fill"] = "PreserveAspectFit"

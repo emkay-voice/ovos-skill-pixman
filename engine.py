@@ -67,6 +67,11 @@ GHOSTS = [2, 3, 4]               # how many ghosts in each maze
 CHASE = [0.6, 0.5, 0.4, 0.3]    # how keen each ghost is to come your way
 DIRS = {"up": (0, -1), "down": (0, 1), "left": (-1, 0), "right": (1, 0)}
 BACK = {"up": "down", "down": "up", "left": "right", "right": "left"}
+#: on a standing (portrait) screen the maze is drawn turned a quarter clockwise:
+#: the maze's up is the screen's right, and so on. What is said is the screen's way.
+TURNED = {"up": "right", "right": "down", "down": "left", "left": "up"}
+UNTURNED = {v: k for k, v in TURNED.items()}
+SCREEN_ORDER = ["up", "down", "left", "right"]
 POWER = 14                       # steps the ghosts stay blue
 NEAR = 5                         # ghosts this close are told about
 DOT, STAR, GHOST, CLEAR = 10, 50, 200, 500
@@ -114,9 +119,18 @@ def _reset(g):
 class Game:
     """One game, played with one language's words."""
 
-    def __init__(self, g, words):
+    def __init__(self, g, words, turned=False):
         self.g = g
         self.words = words
+        self.turned = turned        # drawn turned, on a standing screen
+
+    def screen_way(self, way):
+        """The maze's way -> the way on the screen."""
+        return TURNED[way] if self.turned else way
+
+    def maze_way(self, way):
+        """The way on the screen -> the maze's way."""
+        return UNTURNED[way] if self.turned else way
 
     # -- the maze -------------------------------------------------------------
 
@@ -291,7 +305,7 @@ class Game:
         return names[0] if len(names) == 1 else ", ".join(names[:-1]) + f" {word} " + names[-1]
 
     def _way(self, way):
-        return self.words["way"][way]
+        return self.words["way"][self.screen_way(way)]
 
     def _ghost(self, n):
         names = self.words["ghosts"]
@@ -299,7 +313,8 @@ class Game:
 
     def where(self):
         """Which ways you can go, and the ghosts close by."""
-        parts = [self._say("ways", list=self._join([self._way(w) for w in self.ways()]))]
+        ways = sorted(self.ways(), key=lambda w: SCREEN_ORDER.index(self.screen_way(w)))
+        parts = [self._say("ways", list=self._join([self._way(w) for w in ways]))]
         parts += self.ghost_news(NEAR)
         return " ".join(parts)
 
@@ -342,7 +357,7 @@ class Game:
             return self.g["facing"]
         if way == "back":
             return BACK[self.g["facing"]]
-        return way
+        return self.maze_way(way)
 
     def handle(self, utterance):
         """What was said -> what Pixman does, in words."""

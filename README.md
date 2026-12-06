@@ -5,7 +5,7 @@ watch out for the ghosts. It goes turn by turn: you say a way to go, Pixman walk
 ghosts take their steps. The maze is on the screen and the jam band plays along. Made for
 [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-![Pixman on the screen](screenshot.png)
+<img src='screenshot.png' alt='Pixman on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Pixman on a standing screen' height='300'/>
 
 ## Examples
 
@@ -57,6 +57,11 @@ ghosts in their colours (blue when they flee), Pixman with his pixel eye, and a 
 points, the maze, the dots left and your lives. It is one plain SVG, so it shows on every screen,
 the Mark II's too.
 
+On a standing screen – Emkay on a phone – the picture stands too: the score on top, the maze turned
+a quarter so it fills the screen, and your lives under it. The ways you say and hear are always the
+screen's: *up* is up on the screen, whichever way the maze is drawn. Emkay's browser tells the
+skill which way the screen stands, and when you turn the phone, the picture turns with it.
+
 The [jam band](https://github.com/emkay-voice/ovos-skill-jamband) plays funk in the first maze,
 disco in the second and pop in the third – and rock while the ghosts are blue.
 
@@ -64,6 +69,7 @@ disco in the second and pop in the third – and rock while the ghosts are blue.
 
 - **Show pictures** – on.
 - **Music from the jam band** – on, at **30 %**.
+- **Layout** – `auto` (as the screen stands), `portrait` or `landscape`.
 
 ## For developers
 

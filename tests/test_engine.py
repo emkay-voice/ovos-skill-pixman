@@ -141,3 +141,21 @@ def test_every_language_can_be_played_through(lang):
         wins += gm.g["won"]
         assert all(answer for _, answer in said)
     assert wins >= 2
+
+
+def test_turned_the_ways_are_the_screens(words):
+    """Drawn a quarter turned (a standing screen): what is said and heard is the screen's way."""
+    gm = engine.Game(engine.new_game(1), words, turned=True)
+    assert gm.ways() == ["down", "left", "right"]             # the maze's ways at the start
+    assert gm.where().startswith("You can go up, down and left.")   # the screen's
+    said = gm.handle("up")
+    assert said.startswith("You go up") and gm.g["facing"] == "left"
+    assert "turned" not in gm.g                               # the game itself is the same either way
+
+
+@pytest.mark.parametrize("portrait", [False, True])
+def test_the_picture(words, portrait):
+    gm = game(words)
+    svg = compose(gm.g, words, "Pixman", portrait=portrait)
+    assert svg.startswith("<svg") and ('viewBox="0 0 480 960"' in svg) == portrait
+    assert svg.count("#ffe28a") == gm.g["dots"] - 4             # every dot drawn (and the 4 stars)

@@ -76,3 +76,17 @@ def test_blue_ghosts_get_faster_music(skill):
     skill._play_music()
     assert skill._music["style"] == "rock"
     assert sent(skill, "ovos.jamband.background.stop")
+
+
+def test_a_standing_screen_turns_the_maze(skill):
+    """Emkay's screen stands: the maze is drawn turned, and "up" is the screen's up."""
+    import base64
+    skill.handle_play(say("play pixman"))
+    assert 'viewBox="0 0 800 500"' in base64.b64decode(skill.gui["image"].split(",")[1]).decode()
+    skill.bus.emit(Message("ovos.phal.sensor", {"sensor_id": "screen_orientation", "state": "portrait"}))
+    assert skill.game.turned
+    assert 'viewBox="0 0 480 960"' in base64.b64decode(skill.gui["image"].split(",")[1]).decode()
+    assert skill.game.way_in("up") == "left" and skill.game.way_in("right") == "up"
+    skill.settings["layout"] = "landscape"
+    turn(skill, "where am i")
+    assert not skill.game.turned
