@@ -21,5 +21,9 @@
  "pixman.layout_landscape": "Ajaguda (horitzontal)",
  "pixman.level": "Laberint",
  "pixman.points": "Punts",
- "pixman.lives": "Vides"
+ "pixman.lives": "Vides",
+ "pixman.answer_seconds": "Temps per pensar (segons)",
+ "pixman.answer_seconds.hint": "Quant de temps espera en silenci una resposta – escoltant sense paraula d'activació – abans d'un recordatori amable.",
+ "pixman.listen_during_music": "Escoltar sense paraula d'activació mentre sona la música",
+ "pixman.listen_during_music.hint": "Desactiva-ho si el dispositiu sent la seva pròpia música com a paraules (un dispositiu sense cancel·lació d'eco)."
 }

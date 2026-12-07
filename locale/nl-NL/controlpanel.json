@@ -21,5 +21,9 @@
  "pixman.layout_landscape": "Liggend (landschap)",
  "pixman.level": "Doolhof",
  "pixman.points": "Punten",
- "pixman.lives": "Levens"
+ "pixman.lives": "Levens",
+ "pixman.answer_seconds": "Bedenktijd (seconden)",
+ "pixman.answer_seconds.hint": "Hoe lang er stil op een antwoord wordt gewacht – luisterend zonder activeringswoord – voor een vriendelijke herinnering.",
+ "pixman.listen_during_music": "Luisteren zonder activeringswoord terwijl de muziek speelt",
+ "pixman.listen_during_music.hint": "Zet het uit als het apparaat zijn eigen muziek als woorden hoort (een apparaat zonder echo-onderdrukking)."
 }

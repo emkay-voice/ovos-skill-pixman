@@ -21,5 +21,9 @@
  "pixman.layout_landscape": "Liggende (landskap)",
  "pixman.level": "Labyrint",
  "pixman.points": "Poeng",
- "pixman.lives": "Liv"
+ "pixman.lives": "Liv",
+ "pixman.answer_seconds": "Betenkningstid (sekunder)",
+ "pixman.answer_seconds.hint": "Hvor lenge det ventes stille på et svar – og lyttes uten vekkeord – før en vennlig påminnelse.",
+ "pixman.listen_during_music": "Lytt uten vekkeord mens musikken spiller",
+ "pixman.listen_during_music.hint": "Slå det av hvis enheten hører sin egen musikk som ord (en enhet uten ekkodemping)."
 }

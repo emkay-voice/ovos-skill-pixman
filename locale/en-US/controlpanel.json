@@ -21,5 +21,9 @@
  "pixman.layout_landscape": "Lying (landscape)",
  "pixman.level": "Maze",
  "pixman.points": "Points",
- "pixman.lives": "Lives"
+ "pixman.lives": "Lives",
+ "pixman.answer_seconds": "Time to think (seconds)",
+ "pixman.answer_seconds.hint": "How long it waits quietly for an answer – listening without the wake word – before a kind reminder.",
+ "pixman.listen_during_music": "Listen without the wake word while the music plays",
+ "pixman.listen_during_music.hint": "Turn it off if the device hears its own music as words (a device without echo cancellation)."
 }

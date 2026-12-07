@@ -21,5 +21,9 @@
  "pixman.layout_landscape": "Etzanda (horizontala)",
  "pixman.level": "Labirintoa",
  "pixman.points": "Puntuak",
- "pixman.lives": "Bizitzak"
+ "pixman.lives": "Bizitzak",
+ "pixman.answer_seconds": "Pentsatzeko denbora (segundoak)",
+ "pixman.answer_seconds.hint": "Zenbat denbora itxaroten duen isilik erantzun baten zain – esnatze-hitzik gabe entzuten – oroigarri atsegin baten aurretik.",
+ "pixman.listen_during_music": "Entzun esnatze-hitzik gabe musika jotzen ari den bitartean",
+ "pixman.listen_during_music.hint": "Desaktibatu gailuak bere musika hitz gisa entzuten badu (oihartzun-ezabapenik gabeko gailua)."
 }
