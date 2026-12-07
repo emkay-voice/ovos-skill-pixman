@@ -110,6 +110,23 @@
        "label": "pixman.layout_landscape"
       }
      ]
+    },
+    {
+     "name": "listen_during_music",
+     "label": "pixman.listen_during_music",
+     "hint": "pixman.listen_during_music.hint",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "answer_seconds",
+     "label": "pixman.answer_seconds",
+     "hint": "pixman.answer_seconds.hint",
+     "type": "number",
+     "default": 60,
+     "min": 10,
+     "max": 300,
+     "step": 10
     }
    ]
   }

@@ -21,5 +21,9 @@
  "pixman.layout_landscape": "Tumbada (horizontal)",
  "pixman.level": "Laberinto",
  "pixman.points": "Puntos",
- "pixman.lives": "Vidas"
+ "pixman.lives": "Vidas",
+ "pixman.answer_seconds": "Tiempo para pensar (segundos)",
+ "pixman.answer_seconds.hint": "Cuánto tiempo espera en silencio una respuesta – escuchando sin palabra de activación – antes de un recordatorio amable.",
+ "pixman.listen_during_music": "Escuchar sin palabra de activación mientras suena la música",
+ "pixman.listen_during_music.hint": "Desactívalo si el dispositivo oye su propia música como palabras (un dispositivo sin cancelación de eco)."
 }

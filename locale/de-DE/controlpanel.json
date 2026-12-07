@@ -21,5 +21,9 @@
  "pixman.layout_landscape": "Quer (Querformat)",
  "pixman.level": "Labyrinth",
  "pixman.points": "Punkte",
- "pixman.lives": "Leben"
+ "pixman.lives": "Leben",
+ "pixman.answer_seconds": "Bedenkzeit (Sekunden)",
+ "pixman.answer_seconds.hint": "Wie lange still auf eine Antwort gewartet wird – ohne Aktivierungswort zugehört – vor einer freundlichen Erinnerung.",
+ "pixman.listen_during_music": "Ohne Aktivierungswort zuhören, während die Musik spielt",
+ "pixman.listen_during_music.hint": "Ausschalten, wenn das Gerät seine eigene Musik als Worte hört (ein Gerät ohne Echounterdrückung)."
 }

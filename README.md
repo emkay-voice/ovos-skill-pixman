@@ -74,6 +74,13 @@ In the control panel (*Pixman*, under Everyday): the game on now or the saved on
 - **Music from the jam band** – on, at **20 %**. It is background music: low, and never turned down while Emkay speaks.
 - **Layout** – `auto` (as the screen stands), `portrait` or `landscape`.
 
+**Time to think** (`answer_seconds`, 60 seconds): your move is heard without the wake word,
+however long you think – the listener's hybrid mode, through [ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening). After a quiet while it says "take your time", then "are you
+still there?", and then the game waits, saved, for the wake word.
+
+**Listen without the wake word while the music plays** (`listen_during_music`, on): turn it off on a
+device that hears its own music as words (one without echo cancellation).
+
 ## For developers
 
 The game (`engine.py`) is plain Python with no OVOS in it: `Game(new_game(), words).handle("left")`.
