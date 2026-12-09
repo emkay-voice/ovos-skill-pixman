@@ -2,8 +2,18 @@
  "controlpanel": 1,
  "id": "pixman",
  "title": "pixman.title",
- "group": "everyday",
- "order": 75,
+ "group": "games",
+ "groups": [
+  {
+   "id": "games",
+   "title": {
+    "key": "nav.group.games",
+    "label": "Games"
+   },
+   "order": 7,
+   "level": "everyday"
+  }
+ ],
  "icon": "controlpanel.svg",
  "bus": "ovos.pixman.",
  "blocks": [
