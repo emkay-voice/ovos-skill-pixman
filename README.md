@@ -1,11 +1,11 @@
-# <img src='icon.png' card_color='#2E1065' width='50' height='50' style='vertical-align:bottom'/> Pixman
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/icon.png' card_color='#2E1065' width='50' height='50' style='vertical-align:bottom'/> Pixman
 
 **A maze game by voice.** You are Pixman, in a neon maze full of golden dots. Eat them all – and
 watch out for the ghosts. It goes turn by turn: you say a way to go, Pixman walks, and then the
 ghosts take their steps. The maze is on the screen and the jam band plays along. Made for
 [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-<img src='screenshot.png' alt='Pixman on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Pixman on a standing screen' height='300'/>
+<img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/screenshot.png' alt='Pixman on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/screenshot-portrait.png' alt='Pixman on a standing screen' height='300'/>
 
 ## Examples
 
