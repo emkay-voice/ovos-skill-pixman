@@ -208,6 +208,16 @@ class PixmanSkill(PatientListening, ConversationalSkill, OVOSCommonPlaybackSkill
             self.play_turn(message.data.get("utterance", ""))
 
     def play_turn(self, utterance):
+        turn = self.break_turn(utterance)      # "I need a break" ... "ready" (ovos-patient-listening)
+        if turn == "break":
+            self._save()
+            self._stop_music()
+            return
+        if turn == "back":
+            self._ocp_resume()
+            return
+        if turn:                               # on a break: only "ready" goes on
+            return
         if self._match(utterance, "quit"):
             self._save()
             self.end()
