@@ -9,6 +9,7 @@
   "description": "Ett labyrintspel med rösten: du är Pixman och äter gyllene prickar i en labyrint medan spökena jagar dig. Tur för tur – du flyttar, sedan flyttar spökena. Med bilder och musik. Säg ”spela Pixman”.",
   "examples": [
     "spela Pixman",
+    "spela Pixman 3D",
     "vänster",
     "upp",
     "var är spökena",

@@ -122,6 +122,29 @@
   "hud_points": "POINTS",
   "hud_lives": "VIES",
   "hud_maze": "LABYRINTHE",
-  "hud_dots": "PERLES"
- }
+  "hud_dots": "PERLES",
+  "view_3d": "Maintenant tu vois avec les yeux de Pixman. La gauche et la droite sont celles de Pixman.",
+  "view_map": "Maintenant tu vois le labyrinthe vu de dessus.",
+  "help_3d": "Tu vois avec les yeux de Pixman. Dis tout droit, gauche, droite ou demi tour – Pixman avance jusqu'à ce que le couloir tourne. Demande où sont les fantômes, ou combien de points il reste. Dis carte pour voir le labyrinthe de dessus.",
+  "unknown_3d": "Dis tout droit, gauche, droite ou demi tour."
+ },
+ "rel_way": {
+  "forward": "tout droit",
+  "back": "en arrière",
+  "left": "à gauche",
+  "right": "à droite"
+ },
+ "view_3d": [
+  "3d",
+  "3 d",
+  "trois d",
+  "avec les yeux de pixman"
+ ],
+ "view_map": [
+  "carte",
+  "la carte",
+  "2d",
+  "2 d",
+  "vue de dessus"
+ ]
 }

@@ -119,6 +119,29 @@
   "hud_points": "POÄNG",
   "hud_lives": "LIV",
   "hud_maze": "LABYRINT",
-  "hud_dots": "PRICKAR"
- }
+  "hud_dots": "PRICKAR",
+  "view_3d": "Nu ser du med Pixmans egna ögon. Vänster och höger är Pixmans vänster och höger.",
+  "view_map": "Nu ser du labyrinten ovanifrån.",
+  "help_3d": "Du ser med Pixmans ögon. Säg framåt, vänster, höger eller vänd om – Pixman går tills gången svänger. Fråga var är spökena, eller hur många prickar är kvar. Säg karta för att se labyrinten ovanifrån.",
+  "unknown_3d": "Säg framåt, vänster, höger eller vänd om."
+ },
+ "rel_way": {
+  "forward": "framåt",
+  "back": "bakåt",
+  "left": "åt vänster",
+  "right": "åt höger"
+ },
+ "view_3d": [
+  "3d",
+  "3 d",
+  "tre d",
+  "med pixmans ögon"
+ ],
+ "view_map": [
+  "karta",
+  "kartan",
+  "2d",
+  "2 d",
+  "ovanifrån"
+ ]
 }

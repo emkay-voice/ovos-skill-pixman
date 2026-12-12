@@ -25,5 +25,9 @@
  "pixman.answer_seconds": "Temps de réflexion (secondes)",
  "pixman.answer_seconds.hint": "Combien de temps il attend une réponse en silence – en écoutant sans mot d'activation – avant un gentil rappel.",
  "pixman.listen_during_music": "Écouter sans mot d'activation pendant la musique",
- "pixman.listen_during_music.hint": "Désactivez-le si l'appareil entend sa propre musique comme des mots (un appareil sans annulation d'écho)."
+ "pixman.listen_during_music.hint": "Désactivez-le si l'appareil entend sa propre musique comme des mots (un appareil sans annulation d'écho).",
+ "pixman.view": "Vue",
+ "pixman.view_map": "De dessus (carte)",
+ "pixman.view_3d": "Avec les yeux de Pixman (3D)",
+ "pixman.view.hint": "Comment le labyrinthe est vu au début d'une nouvelle partie. Dis 3D ou carte en jouant pour changer."
 }

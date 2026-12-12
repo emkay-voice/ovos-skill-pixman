@@ -1,3 +1,5 @@
 {"utterance": "joue à pixman", "lang": "fr-FR", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}
 {"utterance": "jouons à pixman", "lang": "fr-FR", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}
 {"utterance": "lance pixman", "lang": "fr-FR", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}
+{"utterance": "joue à pixman 3d", "lang": "fr-FR", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}
+{"utterance": "lance pixman en 3d", "lang": "fr-FR", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}

@@ -72,6 +72,11 @@ BACK = {"up": "down", "down": "up", "left": "right", "right": "left"}
 TURNED = {"up": "right", "right": "down", "down": "left", "left": "up"}
 UNTURNED = {v: k for k, v in TURNED.items()}
 SCREEN_ORDER = ["up", "down", "left", "right"]
+#: seen with Pixman's own eyes (3D): left and right are Pixman's, and up is ahead
+LEFT_OF = {"up": "left", "left": "down", "down": "right", "right": "up"}
+RIGHT_OF = {v: k for k, v in LEFT_OF.items()}
+REL_ORDER = ["forward", "left", "right", "back"]
+VIEWS = ("map", "3d")
 POWER = 14                       # steps the ghosts stay blue
 NEAR = 5                         # ghosts this close are told about
 DOT, STAR, GHOST, CLEAR = 10, 50, 200, 500
@@ -91,9 +96,11 @@ def find(maze, mark):
     return None
 
 
-def new_game(seed=None):
+def new_game(seed=None, view="map"):
+    """A new game. ``view`` is how it is seen: "map" (from above) or "3d" (with Pixman's eyes)."""
     g = {"level": 0, "points": 0, "lives": LIVES, "won": False, "lost": False, "moves": 0,
-         "seed": random.randrange(1 << 30) if seed is None else seed}
+         "seed": random.randrange(1 << 30) if seed is None else seed,
+         "view": view if view in VIEWS else "map"}
     _new_maze(g)
     return g
 
@@ -131,6 +138,25 @@ class Game:
     def maze_way(self, way):
         """The way on the screen -> the maze's way."""
         return UNTURNED[way] if self.turned else way
+
+    @property
+    def three_d(self):
+        """Seen with Pixman's eyes: the ways are Pixman's own (ahead, left, right, back)."""
+        return self.g.get("view") == "3d"
+
+    def rel(self, way):
+        """The maze's way -> Pixman's own: "forward", "back", "left" or "right"."""
+        f = self.g["facing"]
+        return {f: "forward", BACK[f]: "back", LEFT_OF[f]: "left", RIGHT_OF[f]: "right"}[way]
+
+    def unrel(self, way):
+        """Pixman's own way (or "up"/"down": ahead and back) -> the maze's way."""
+        f = self.g["facing"]
+        return {"forward": f, "up": f, "back": BACK[f], "down": BACK[f],
+                "left": LEFT_OF[f], "right": RIGHT_OF[f]}[way]
+
+    def set_view(self, view):
+        self.g["view"] = view if view in VIEWS else "map"
 
     # -- the maze -------------------------------------------------------------
 
@@ -305,6 +331,8 @@ class Game:
         return names[0] if len(names) == 1 else ", ".join(names[:-1]) + f" {word} " + names[-1]
 
     def _way(self, way):
+        if self.three_d:
+            return self.words["rel_way"][self.rel(way)]
         return self.words["way"][self.screen_way(way)]
 
     def _ghost(self, n):
@@ -313,7 +341,10 @@ class Game:
 
     def where(self):
         """Which ways you can go, and the ghosts close by."""
-        ways = sorted(self.ways(), key=lambda w: SCREEN_ORDER.index(self.screen_way(w)))
+        if self.three_d:
+            ways = sorted(self.ways(), key=lambda w: REL_ORDER.index(self.rel(w)))
+        else:
+            ways = sorted(self.ways(), key=lambda w: SCREEN_ORDER.index(self.screen_way(w)))
         parts = [self._say("ways", list=self._join([self._way(w) for w in ways]))]
         parts += self.ghost_news(NEAR)
         return " ".join(parts)
@@ -353,6 +384,8 @@ class Game:
         if not found:
             return None
         way = min(found)[2]
+        if self.three_d:
+            return self.unrel(way)
         if way == "forward":
             return self.g["facing"]
         if way == "back":
@@ -370,23 +403,30 @@ class Game:
             return self._say("score", points=g["points"], lives=g["lives"], level=g["level"] + 1, dots=g["dots"])
         if self.says(utterance, "dots_q"):
             return self.dots_left()
+        if self.says(utterance, "view_3d"):
+            self.set_view("3d")
+            return self._say("view_3d") + " " + self.where()
+        if self.says(utterance, "view_map"):
+            self.set_view("map")
+            return self._say("view_map") + " " + self.where()
         if self.says(utterance, "help"):
-            return self._say("help") + " " + self.where()
+            return self._say("help_3d" if self.three_d else "help") + " " + self.where()
         way = self.way_in(utterance)
         if way is None:
             if self.says(utterance, "where"):
                 return self.where()
-            return self._say("unknown")
+            return self._say("unknown_3d" if self.three_d else "unknown")
         level = g["level"]
+        said_way = self._way(way)              # as said: in 3D Pixman then faces it, and it is "ahead"
         done = self.walk(way)
         if done.get("wall"):
-            return self._say("wall", way=self._way(way)) + " " + self.where()
+            return self._say("wall", way=said_way) + " " + self.where()
         if done["dots"] == 1:
-            parts = [self._say("walked_one", way=self._way(way), steps=done["steps"])]
+            parts = [self._say("walked_one", way=said_way, steps=done["steps"])]
         elif done["dots"]:
-            parts = [self._say("walked_dots", way=self._way(way), steps=done["steps"], dots=done["dots"])]
+            parts = [self._say("walked_dots", way=said_way, steps=done["steps"], dots=done["dots"])]
         else:
-            parts = [self._say("walked", way=self._way(way), steps=done["steps"])]
+            parts = [self._say("walked", way=said_way, steps=done["steps"])]
         for event, n in done["events"]:
             if event == "star":
                 parts.append(self._say("star"))

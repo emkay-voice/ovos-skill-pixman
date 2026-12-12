@@ -119,6 +119,31 @@
   "hud_points": "POINT",
   "hud_lives": "LIV",
   "hud_maze": "LABYRINT",
-  "hud_dots": "PRIKKER"
- }
+  "hud_dots": "PRIKKER",
+  "view_3d": "Nu ser du med Pixmans egne øjne. Venstre og højre er Pixmans venstre og højre.",
+  "view_map": "Nu ser du labyrinten oppefra.",
+  "help_3d": "Du ser med Pixmans øjne. Sig frem, venstre, højre eller vend om – Pixman går, til gangen drejer. Spørg hvor er spøgelserne, eller hvor mange prikker er der tilbage. Sig kort for at se labyrinten oppefra.",
+  "unknown_3d": "Sig frem, venstre, højre eller vend om."
+ },
+ "rel_way": {
+  "forward": "fremad",
+  "back": "bagud",
+  "left": "til venstre",
+  "right": "til højre"
+ },
+ "view_3d": [
+  "3d",
+  "3 d",
+  "tre d",
+  "med pixmans øjne",
+  "førsteperson"
+ ],
+ "view_map": [
+  "kort",
+  "kortet",
+  "2d",
+  "2 d",
+  "oppefra",
+  "fra oven"
+ ]
 }

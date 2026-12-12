@@ -122,6 +122,29 @@
   "hud_points": "PUNTEN",
   "hud_lives": "LEVENS",
   "hud_maze": "DOOLHOF",
-  "hud_dots": "BOLLETJES"
- }
+  "hud_dots": "BOLLETJES",
+  "view_3d": "Nu kijk je met Pixmans eigen ogen. Links en rechts zijn Pixmans links en rechts.",
+  "view_map": "Nu zie je het doolhof van boven.",
+  "help_3d": "Je kijkt met Pixmans ogen. Zeg vooruit, links, rechts of omdraaien – Pixman loopt tot de gang afbuigt. Vraag waar zijn de spoken, of hoeveel stippen zijn er nog. Zeg kaart om het doolhof van boven te zien.",
+  "unknown_3d": "Zeg vooruit, links, rechts of omdraaien."
+ },
+ "rel_way": {
+  "forward": "vooruit",
+  "back": "terug",
+  "left": "naar links",
+  "right": "naar rechts"
+ },
+ "view_3d": [
+  "3d",
+  "3 d",
+  "drie d",
+  "met pixmans ogen"
+ ],
+ "view_map": [
+  "kaart",
+  "de kaart",
+  "2d",
+  "2 d",
+  "van boven"
+ ]
 }

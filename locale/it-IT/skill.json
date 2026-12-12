@@ -9,6 +9,7 @@
   "description": "Un gioco del labirinto con la voce: sei Pixman e mangi perle dorate in un labirinto mentre i fantasmi ti danno la caccia. A turni – ti muovi tu, poi i fantasmi. Con immagini e musica. Di' «gioca a Pixman».",
   "examples": [
     "gioca a Pixman",
+    "gioca a Pixman 3D",
     "sinistra",
     "su",
     "dove sono i fantasmi",

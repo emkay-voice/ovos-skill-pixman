@@ -1,3 +1,5 @@
 {"utterance": "xoga a pixman", "lang": "gl-ES", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}
 {"utterance": "xoguemos a pixman", "lang": "gl-ES", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}
 {"utterance": "comeza pixman", "lang": "gl-ES", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}
+{"utterance": "xoga a pixman 3d", "lang": "gl-ES", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}
+{"utterance": "comeza pixman en 3d", "lang": "gl-ES", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}

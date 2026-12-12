@@ -25,5 +25,9 @@
  "pixman.answer_seconds": "Bedenkzeit (Sekunden)",
  "pixman.answer_seconds.hint": "Wie lange still auf eine Antwort gewartet wird – ohne Aktivierungswort zugehört – vor einer freundlichen Erinnerung.",
  "pixman.listen_during_music": "Ohne Aktivierungswort zuhören, während die Musik spielt",
- "pixman.listen_during_music.hint": "Ausschalten, wenn das Gerät seine eigene Musik als Worte hört (ein Gerät ohne Echounterdrückung)."
+ "pixman.listen_during_music.hint": "Ausschalten, wenn das Gerät seine eigene Musik als Worte hört (ein Gerät ohne Echounterdrückung).",
+ "pixman.view": "Ansicht",
+ "pixman.view_map": "Von oben (Karte)",
+ "pixman.view_3d": "Mit Pixmans Augen (3D)",
+ "pixman.view.hint": "Wie das Labyrinth zu sehen ist, wenn ein neues Spiel beginnt. Sag beim Spielen 3D oder Karte, um zu wechseln."
 }

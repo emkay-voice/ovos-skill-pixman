@@ -25,5 +25,9 @@
  "pixman.answer_seconds": "Tempo para pensar (segundos)",
  "pixman.answer_seconds.hint": "Canto tempo agarda en silencio unha resposta – escoitando sen palabra de activación – antes dun recordatorio amable.",
  "pixman.listen_during_music": "Escoitar sen palabra de activación mentres soa a música",
- "pixman.listen_during_music.hint": "Desactívao se o dispositivo oe a súa propia música como palabras (un dispositivo sen cancelación de eco)."
+ "pixman.listen_during_music.hint": "Desactívao se o dispositivo oe a súa propia música como palabras (un dispositivo sen cancelación de eco).",
+ "pixman.view": "Vista",
+ "pixman.view_map": "Desde arriba (mapa)",
+ "pixman.view_3d": "Cos ollos de Pixman (3D)",
+ "pixman.view.hint": "Como se ve o labirinto cando comeza unha partida nova. Di 3D ou mapa mentres xogas para cambiar."
 }

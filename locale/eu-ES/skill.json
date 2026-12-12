@@ -9,6 +9,7 @@
   "description": "Ahotsezko labirinto jokoa: Pixman zara eta urrezko perlak jaten dituzu labirinto batean, mamuek zure atzetik dabiltzan bitartean. Txandaka – zu mugitzen zara, gero mamuak. Irudiekin eta musikarekin. Esan «jokatu Pixman».",
   "examples": [
     "jokatu Pixman",
+    "jokatu Pixman 3D",
     "ezkerrera",
     "gora",
     "non daude mamuak",

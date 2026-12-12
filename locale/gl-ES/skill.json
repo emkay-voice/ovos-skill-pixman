@@ -9,6 +9,7 @@
   "description": "Un xogo de labirinto coa voz: es Pixman e comes perlas douradas nun labirinto mentres as pantasmas te perseguen. Por quendas – móveste ti e despois as pantasmas. Con imaxes e música. Di «xoga a Pixman».",
   "examples": [
     "xoga a Pixman",
+    "xoga a Pixman 3D",
     "esquerda",
     "arriba",
     "onde están as pantasmas",

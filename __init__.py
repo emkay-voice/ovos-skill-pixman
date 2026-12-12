@@ -17,8 +17,9 @@
 "Play Pixman" - and you are Pixman, in a neon maze of golden dots. Say a way
 to go ("left", "up"); Pixman walks until the corridor turns, eating dots, and
 the ghosts take their steps too. Ask "where are the ghosts". A golden star
-turns them blue, and then you can catch them. The maze is on the screen and
-the jam band plays. The game is saved as you go - also for your other
+turns them blue, and then you can catch them. The maze is on the screen -
+from above, or ("play Pixman 3D", "3D") with Pixman's own eyes - and the
+jam band plays. The game is saved as you go - also for your other
 devices with My Emkay. Made for Emkay, works on any OpenVoiceOS."""
 import json
 import random
@@ -39,7 +40,7 @@ from .picture import compose, data_url
 
 ICON = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/icon.png"
 DEFAULTS = {"music": True, "music_volume": 20, "pictures": True, "layout": "auto",
-            "listen_during_music": True}
+            "listen_during_music": True, "view": "map"}
 #: the band, maze by maze - and faster while the ghosts are blue
 MUSIC = [{"style": "funk", "tempo": 104, "parts": ["drums", "bass", "guitar", "organ"]},
          {"style": "disco", "tempo": 116, "parts": ["drums", "bass", "strings", "piano"]},
@@ -158,18 +159,30 @@ class PixmanSkill(PatientListening, ConversationalSkill, OVOSCommonPlaybackSkill
 
     @intent_handler("play.intent")
     def handle_play(self, message):
-        """"Play Pixman", "start Pixman over"."""
-        self.start(fresh=self._match(message.data.get("utterance", ""), "restart"))
+        """"Play Pixman", "start Pixman over", "play Pixman 3D"."""
+        utterance = message.data.get("utterance", "")
+        self.start(fresh=self._match(utterance, "restart"), view=self._view_in(utterance))
 
-    def start(self, fresh=False):
+    def _view_in(self, utterance):
+        """"3D" or "map" in what was said, else None."""
+        if self._match(utterance, "view_3d"):
+            return "3d"
+        if self._match(utterance, "view_map"):
+            return "map"
+        return None
+
+    def start(self, fresh=False, view=None):
         saved = None if fresh else (self._load_game() or self._synced_game())
         words = self._words()
         if saved and not saved.get("won") and not saved.get("lost"):
             self.game = Game(saved, words, turned=self._portrait())
+            if view:
+                self.game.set_view(view)
             opening = self._say("welcome_back") + " " + self.game.describe()
         else:
-            self.game = Game(new_game(), words, turned=self._portrait())
-            opening = self._say("intro") + " " + self.game.describe()
+            self.game = Game(new_game(view=view or self._setting("view")), words, turned=self._portrait())
+            seen = (" " + self._say("view_3d")) if self.game.three_d else ""
+            opening = self._say("intro") + seen + " " + self.game.describe()
         self._show()
         self._play_music()
         self.speak(opening, expect_response=True)
@@ -277,21 +290,27 @@ class PixmanSkill(PatientListening, ConversationalSkill, OVOSCommonPlaybackSkill
 
     # -- OCP: "play ..." -------------------------------------------------------------------
 
-    def _entry(self, confidence):
-        return MediaEntry(uri="pixman:game", title=self._words()["title"], image=ICON, skill_icon=ICON,
+    def _entry(self, confidence, view=None):
+        uri = "pixman:3d" if view == "3d" else "pixman:map" if view == "map" else "pixman:game"
+        title = self._words()["title"] + (" 3D" if view == "3d" else "")
+        return MediaEntry(uri=uri, title=title, image=ICON, skill_icon=ICON,
                           playback=PlaybackType.SKILL, media_type=MediaType.GAME, match_confidence=confidence)
 
     @ocp_search()
     def search_pixman(self, phrase, media_type=MediaType.GENERIC):
-        """"play Pixman" -> the game."""
+        """"play Pixman" -> the game ("play Pixman 3D" -> seen with Pixman's eyes)."""
         said = normalize(phrase)
+        view = self._view_in(phrase)
+        if view:                                       # "pixman 3d": the 3d isn't part of the name
+            for w in self._words()["view_3d" if view == "3d" else "view_map"]:
+                said = f" {said} ".replace(f" {normalize(w)} ", " ").strip()
         names = sorted((normalize(n) for n in self._words()["names"]), key=len, reverse=True)
         for n in names:
             if n and f" {n} " in f" {said} ":
                 whole = len(n) >= len(said) - 4
                 game = media_type in (MediaType.GAME, MediaType.GENERIC)
                 confidence = (100 if whole else 90) if game else (80 if whole else 0)
-                return [self._entry(confidence)] if confidence else []
+                return [self._entry(confidence, view)] if confidence else []
         return []
 
     @ocp_featured_media()
@@ -302,7 +321,8 @@ class PixmanSkill(PatientListening, ConversationalSkill, OVOSCommonPlaybackSkill
         return playlist
 
     def _ocp_play(self, message=None):
-        self.start()
+        uri = ((message.data or {}).get("uri") or "") if message is not None else ""
+        self.start(view={"pixman:3d": "3d", "pixman:map": "map"}.get(uri))
 
     def _ocp_pause(self, message=None):
         self._save()

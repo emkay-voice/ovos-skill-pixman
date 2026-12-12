@@ -122,6 +122,29 @@
   "hud_points": "PUNTI",
   "hud_lives": "VITE",
   "hud_maze": "LABIRINTO",
-  "hud_dots": "PERLE"
- }
+  "hud_dots": "PERLE",
+  "view_3d": "Ora vedi con gli occhi di Pixman. Sinistra e destra sono quelle di Pixman.",
+  "view_map": "Ora vedi il labirinto dall'alto.",
+  "help_3d": "Vedi con gli occhi di Pixman. Di' avanti, sinistra, destra o girati: Pixman cammina finché il corridoio non gira. Chiedi dove sono i fantasmi, o quanti puntini restano. Di' mappa per vedere il labirinto dall'alto.",
+  "unknown_3d": "Di' avanti, sinistra, destra o girati."
+ },
+ "rel_way": {
+  "forward": "avanti",
+  "back": "indietro",
+  "left": "a sinistra",
+  "right": "a destra"
+ },
+ "view_3d": [
+  "3d",
+  "3 d",
+  "tre d",
+  "con gli occhi di pixman"
+ ],
+ "view_map": [
+  "mappa",
+  "la mappa",
+  "2d",
+  "2 d",
+  "dall'alto"
+ ]
 }

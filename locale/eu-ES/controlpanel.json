@@ -25,5 +25,9 @@
  "pixman.answer_seconds": "Pentsatzeko denbora (segundoak)",
  "pixman.answer_seconds.hint": "Zenbat denbora itxaroten duen isilik erantzun baten zain – esnatze-hitzik gabe entzuten – oroigarri atsegin baten aurretik.",
  "pixman.listen_during_music": "Entzun esnatze-hitzik gabe musika jotzen ari den bitartean",
- "pixman.listen_during_music.hint": "Desaktibatu gailuak bere musika hitz gisa entzuten badu (oihartzun-ezabapenik gabeko gailua)."
+ "pixman.listen_during_music.hint": "Desaktibatu gailuak bere musika hitz gisa entzuten badu (oihartzun-ezabapenik gabeko gailua).",
+ "pixman.view": "Ikuspegia",
+ "pixman.view_map": "Goitik (mapa)",
+ "pixman.view_3d": "Pixmanen begiekin (3D)",
+ "pixman.view.hint": "Nola ikusten den labirintoa joko berri bat hastean. Esan 3D edo mapa jokatzen ari zarela aldatzeko."
 }
