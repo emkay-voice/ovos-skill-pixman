@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-pixman"
-version = "0.1.0a9"
+version = "0.1.0a10"
 description = "Pixman: a maze game by voice - eat the golden dots, flee the ghosts, turn by turn, from above or in 3D. With pictures and music. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
