@@ -9,6 +9,7 @@
   "description": "Et labyrintspil med stemmen: du er Pixman og spiser gyldne prikker i en labyrint, mens spøgelserne jager dig. Tur for tur – du flytter, så flytter spøgelserne. Med billeder og musik. Sig »spil Pixman«.",
   "examples": [
     "spil Pixman",
+    "spil Pixman 3D",
     "venstre",
     "op",
     "hvor er spøgelserne",

@@ -119,6 +119,29 @@
   "hud_points": "PUNTOS",
   "hud_lives": "VIDAS",
   "hud_maze": "LABERINTO",
-  "hud_dots": "PERLAS"
- }
+  "hud_dots": "PERLAS",
+  "view_3d": "Ahora ves con los ojos de Pixman. La izquierda y la derecha son las de Pixman.",
+  "view_map": "Ahora ves el laberinto desde arriba.",
+  "help_3d": "Ves con los ojos de Pixman. Di adelante, izquierda, derecha o date la vuelta: Pixman camina hasta que el pasillo gira. Pregunta dónde están los fantasmas, o cuántos puntos quedan. Di mapa para ver el laberinto desde arriba.",
+  "unknown_3d": "Di adelante, izquierda, derecha o date la vuelta."
+ },
+ "rel_way": {
+  "forward": "adelante",
+  "back": "atrás",
+  "left": "a la izquierda",
+  "right": "a la derecha"
+ },
+ "view_3d": [
+  "3d",
+  "3 d",
+  "tres d",
+  "con los ojos de pixman"
+ ],
+ "view_map": [
+  "mapa",
+  "el mapa",
+  "2d",
+  "2 d",
+  "desde arriba"
+ ]
 }

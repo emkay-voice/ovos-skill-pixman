@@ -121,6 +121,29 @@
   "hud_points": "PUNTS",
   "hud_lives": "VIDES",
   "hud_maze": "LABERINT",
-  "hud_dots": "PERLES"
- }
+  "hud_dots": "PERLES",
+  "view_3d": "Ara veus amb els ulls de Pixman. L'esquerra i la dreta són les de Pixman.",
+  "view_map": "Ara veus el laberint des de dalt.",
+  "help_3d": "Veus amb els ulls de Pixman. Digues endavant, esquerra, dreta o fes mitja volta: Pixman camina fins que el passadís gira. Pregunta on són els fantasmes, o quants punts queden. Digues mapa per veure el laberint des de dalt.",
+  "unknown_3d": "Digues endavant, esquerra, dreta o fes mitja volta."
+ },
+ "rel_way": {
+  "forward": "endavant",
+  "back": "enrere",
+  "left": "a l'esquerra",
+  "right": "a la dreta"
+ },
+ "view_3d": [
+  "3d",
+  "3 d",
+  "tres d",
+  "amb els ulls de pixman"
+ ],
+ "view_map": [
+  "mapa",
+  "el mapa",
+  "2d",
+  "2 d",
+  "des de dalt"
+ ]
 }

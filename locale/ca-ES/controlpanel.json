@@ -25,5 +25,9 @@
  "pixman.answer_seconds": "Temps per pensar (segons)",
  "pixman.answer_seconds.hint": "Quant de temps espera en silenci una resposta – escoltant sense paraula d'activació – abans d'un recordatori amable.",
  "pixman.listen_during_music": "Escoltar sense paraula d'activació mentre sona la música",
- "pixman.listen_during_music.hint": "Desactiva-ho si el dispositiu sent la seva pròpia música com a paraules (un dispositiu sense cancel·lació d'eco)."
+ "pixman.listen_during_music.hint": "Desactiva-ho si el dispositiu sent la seva pròpia música com a paraules (un dispositiu sense cancel·lació d'eco).",
+ "pixman.view": "Vista",
+ "pixman.view_map": "Des de dalt (mapa)",
+ "pixman.view_3d": "Amb els ulls de Pixman (3D)",
+ "pixman.view.hint": "Com es veu el laberint quan comença una partida nova. Digues 3D o mapa mentre jugues per canviar."
 }

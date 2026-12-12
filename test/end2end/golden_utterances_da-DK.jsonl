@@ -1,3 +1,5 @@
 {"utterance": "spil pixman", "lang": "da-DK", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}
 {"utterance": "lad os spille pixman", "lang": "da-DK", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}
 {"utterance": "start pixman", "lang": "da-DK", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}
+{"utterance": "spil pixman 3d", "lang": "da-DK", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}
+{"utterance": "start pixman i 3d", "lang": "da-DK", "skill_id": "ovos-skill-pixman.emkay-voice", "intent_label": "play.intent", "machine_generated": true}

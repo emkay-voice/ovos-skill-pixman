@@ -9,6 +9,7 @@
   "description": "A maze game by voice: you are Pixman, eating golden dots in a maze while ghosts hunt you. Turn by turn - you move, then the ghosts. With pictures and music. Say \"play Pixman\".",
   "examples": [
     "play Pixman",
+    "play Pixman 3D",
     "left",
     "up",
     "where are the ghosts",

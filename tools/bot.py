@@ -27,12 +27,14 @@ def choose(game):
     return best[1]
 
 
-def play(engine, words, seed, limit=600):
-    game = engine.Game(engine.new_game(seed), words)
+def play(engine, words, seed, limit=600, view="map"):
+    """Play a whole game. In 3D the bot says Pixman's own ways: forward, left, right, back."""
+    game = engine.Game(engine.new_game(seed, view=view), words)
     said = []
     for _ in range(limit):
         if game.g["won"] or game.g["lost"]:
             break
-        line = words["ways"][choose(game)][0]
+        way = choose(game)
+        line = words["ways"][game.rel(way) if view == "3d" else way][0]
         said.append((line, game.handle(line)))
     return game, said

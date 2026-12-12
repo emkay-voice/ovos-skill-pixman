@@ -122,6 +122,29 @@
   "hud_points": "PUNKTE",
   "hud_lives": "LEBEN",
   "hud_maze": "LABYRINTH",
-  "hud_dots": "PERLEN"
- }
+  "hud_dots": "PERLEN",
+  "view_3d": "Jetzt siehst du mit Pixmans eigenen Augen. Links und rechts sind Pixmans links und rechts.",
+  "view_map": "Jetzt siehst du das Labyrinth von oben.",
+  "help_3d": "Du siehst mit Pixmans Augen. Sag vorwärts, links, rechts oder umdrehen – Pixman geht, bis der Gang abbiegt. Frag wo sind die Geister, oder wie viele Punkte sind noch übrig. Sag Karte, um das Labyrinth von oben zu sehen.",
+  "unknown_3d": "Sag vorwärts, links, rechts oder umdrehen."
+ },
+ "rel_way": {
+  "forward": "geradeaus",
+  "back": "zurück",
+  "left": "nach links",
+  "right": "nach rechts"
+ },
+ "view_3d": [
+  "3d",
+  "3 d",
+  "drei d",
+  "mit pixmans augen"
+ ],
+ "view_map": [
+  "karte",
+  "die karte",
+  "2d",
+  "2 d",
+  "von oben"
+ ]
 }

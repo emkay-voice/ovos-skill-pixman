@@ -25,5 +25,9 @@
  "pixman.answer_seconds": "Betænkningstid (sekunder)",
  "pixman.answer_seconds.hint": "Hvor længe der ventes stille på et svar – og lyttes uden vækkeord – før en venlig påmindelse.",
  "pixman.listen_during_music": "Lyt uden vækkeord, mens musikken spiller",
- "pixman.listen_during_music.hint": "Slå det fra, hvis enheden hører sin egen musik som ord (en enhed uden ekkodæmpning)."
+ "pixman.listen_during_music.hint": "Slå det fra, hvis enheden hører sin egen musik som ord (en enhed uden ekkodæmpning).",
+ "pixman.view": "Visning",
+ "pixman.view_map": "Oppefra (kort)",
+ "pixman.view_3d": "Med Pixmans øjne (3D)",
+ "pixman.view.hint": "Hvordan labyrinten ses, når et nyt spil starter. Sig 3D eller kort undervejs for at skifte."
 }

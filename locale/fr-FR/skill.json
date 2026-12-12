@@ -9,6 +9,7 @@
   "description": "Un jeu de labyrinthe à la voix : tu es Pixman et tu manges des perles dorées dans un labyrinthe pendant que les fantômes te chassent. Tour par tour – tu bouges, puis les fantômes. Avec images et musique. Dis « joue à Pixman ».",
   "examples": [
     "joue à Pixman",
+    "joue à Pixman 3D",
     "gauche",
     "en haut",
     "où sont les fantômes",

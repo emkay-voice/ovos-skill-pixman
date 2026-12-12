@@ -25,5 +25,9 @@
  "pixman.answer_seconds": "Bedenktijd (seconden)",
  "pixman.answer_seconds.hint": "Hoe lang er stil op een antwoord wordt gewacht – luisterend zonder activeringswoord – voor een vriendelijke herinnering.",
  "pixman.listen_during_music": "Luisteren zonder activeringswoord terwijl de muziek speelt",
- "pixman.listen_during_music.hint": "Zet het uit als het apparaat zijn eigen muziek als woorden hoort (een apparaat zonder echo-onderdrukking)."
+ "pixman.listen_during_music.hint": "Zet het uit als het apparaat zijn eigen muziek als woorden hoort (een apparaat zonder echo-onderdrukking).",
+ "pixman.view": "Weergave",
+ "pixman.view_map": "Van boven (kaart)",
+ "pixman.view_3d": "Met Pixmans ogen (3D)",
+ "pixman.view.hint": "Hoe het doolhof te zien is als een nieuw spel begint. Zeg 3D of kaart tijdens het spelen om te wisselen."
 }

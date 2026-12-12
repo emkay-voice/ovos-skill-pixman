@@ -121,6 +121,29 @@
   "hud_points": "PUNTUAK",
   "hud_lives": "BIZITZAK",
   "hud_maze": "LABIRINTOA",
-  "hud_dots": "PERLAK"
- }
+  "hud_dots": "PERLAK",
+  "view_3d": "Orain Pixmanen begiekin ikusten duzu. Ezkerra eta eskuina Pixmanenak dira.",
+  "view_map": "Orain labirintoa goitik ikusten duzu.",
+  "help_3d": "Pixmanen begiekin ikusten duzu. Esan aurrera, ezkerrera, eskuinera edo buelta eman: Pixmanek korridorea biratu arte egiten du aurrera. Galdetu non daude mamuak, edo zenbat puntu geratzen diren. Esan mapa labirintoa goitik ikusteko.",
+  "unknown_3d": "Esan aurrera, ezkerrera, eskuinera edo buelta eman."
+ },
+ "rel_way": {
+  "forward": "aurrera",
+  "back": "atzera",
+  "left": "ezkerrera",
+  "right": "eskuinera"
+ },
+ "view_3d": [
+  "3d",
+  "3 d",
+  "hiru d",
+  "pixmanen begiekin"
+ ],
+ "view_map": [
+  "mapa",
+  "mapan",
+  "2d",
+  "2 d",
+  "goitik"
+ ]
 }

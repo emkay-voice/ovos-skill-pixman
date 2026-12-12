@@ -102,6 +102,23 @@
      "step": 5
     },
     {
+     "name": "view",
+     "label": "pixman.view",
+     "hint": "pixman.view.hint",
+     "type": "select",
+     "default": "map",
+     "options": [
+      {
+       "value": "map",
+       "label": "pixman.view_map"
+      },
+      {
+       "value": "3d",
+       "label": "pixman.view_3d"
+      }
+     ]
+    },
+    {
      "name": "layout",
      "label": "pixman.layout",
      "type": "select",

@@ -25,5 +25,9 @@
  "pixman.answer_seconds": "Time to think (seconds)",
  "pixman.answer_seconds.hint": "How long it waits quietly for an answer – listening without the wake word – before a kind reminder.",
  "pixman.listen_during_music": "Listen without the wake word while the music plays",
- "pixman.listen_during_music.hint": "Turn it off if the device hears its own music as words (a device without echo cancellation)."
+ "pixman.listen_during_music.hint": "Turn it off if the device hears its own music as words (a device without echo cancellation).",
+ "pixman.view": "View",
+ "pixman.view_map": "From above (map)",
+ "pixman.view_3d": "With Pixman's eyes (3D)",
+ "pixman.view.hint": "How the maze is seen when a new game starts. Say 3D or map while you play to switch."
 }

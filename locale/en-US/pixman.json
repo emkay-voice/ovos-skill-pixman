@@ -121,6 +121,29 @@
   "hud_points": "POINTS",
   "hud_lives": "LIVES",
   "hud_maze": "MAZE",
-  "hud_dots": "DOTS"
- }
+  "hud_dots": "DOTS",
+  "view_3d": "Now you see with Pixman's own eyes. Left and right are Pixman's left and right.",
+  "view_map": "Now you see the maze from above.",
+  "help_3d": "You see with Pixman's eyes. Say forward, left, right or turn around - Pixman walks until the corridor turns. Ask where are the ghosts, or how many dots are left. Say map to see the maze from above.",
+  "unknown_3d": "Say forward, left, right or turn around."
+ },
+ "rel_way": {
+  "forward": "ahead",
+  "back": "back",
+  "left": "left",
+  "right": "right"
+ },
+ "view_3d": [
+  "3d",
+  "3 d",
+  "three d",
+  "first person"
+ ],
+ "view_map": [
+  "map",
+  "2d",
+  "2 d",
+  "from above",
+  "top view"
+ ]
 }

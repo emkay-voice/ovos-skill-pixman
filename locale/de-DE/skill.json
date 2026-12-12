@@ -9,6 +9,7 @@
   "description": "Ein Labyrinthspiel mit der Stimme: Du bist Pixman und frisst goldene Perlen in einem Labyrinth, während die Geister dich jagen. Zug um Zug – du ziehst, dann die Geister. Mit Bildern und Musik. Sag „spiel Pixman“.",
   "examples": [
     "spiel Pixman",
+    "spiel Pixman 3D",
     "links",
     "oben",
     "wo sind die Geister",

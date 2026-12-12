@@ -120,6 +120,29 @@
   "hud_points": "PUNTOS",
   "hud_lives": "VIDAS",
   "hud_maze": "LABIRINTO",
-  "hud_dots": "PERLAS"
- }
+  "hud_dots": "PERLAS",
+  "view_3d": "Agora ves cos ollos de Pixman. A esquerda e a dereita son as de Pixman.",
+  "view_map": "Agora ves o labirinto desde arriba.",
+  "help_3d": "Ves cos ollos de Pixman. Di adiante, esquerda, dereita ou dá a volta: Pixman camiña ata que o corredor xira. Pregunta onde están as pantasmas, ou cantos puntos quedan. Di mapa para ver o labirinto desde arriba.",
+  "unknown_3d": "Di adiante, esquerda, dereita ou dá a volta."
+ },
+ "rel_way": {
+  "forward": "adiante",
+  "back": "atrás",
+  "left": "á esquerda",
+  "right": "á dereita"
+ },
+ "view_3d": [
+  "3d",
+  "3 d",
+  "tres d",
+  "cos ollos de pixman"
+ ],
+ "view_map": [
+  "mapa",
+  "o mapa",
+  "2d",
+  "2 d",
+  "desde arriba"
+ ]
 }

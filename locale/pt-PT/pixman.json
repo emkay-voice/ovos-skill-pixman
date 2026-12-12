@@ -123,6 +123,29 @@
   "hud_points": "PONTOS",
   "hud_lives": "VIDAS",
   "hud_maze": "LABIRINTO",
-  "hud_dots": "PÉROLAS"
- }
+  "hud_dots": "PÉROLAS",
+  "view_3d": "Agora vês com os olhos do Pixman. A esquerda e a direita são as do Pixman.",
+  "view_map": "Agora vês o labirinto de cima.",
+  "help_3d": "Vês com os olhos do Pixman. Diz em frente, esquerda, direita ou dá meia volta: o Pixman anda até o corredor virar. Pergunta onde estão os fantasmas, ou quantos pontos faltam. Diz mapa para ver o labirinto de cima.",
+  "unknown_3d": "Diz em frente, esquerda, direita ou dá meia volta."
+ },
+ "rel_way": {
+  "forward": "em frente",
+  "back": "para trás",
+  "left": "para a esquerda",
+  "right": "para a direita"
+ },
+ "view_3d": [
+  "3d",
+  "3 d",
+  "três d",
+  "com os olhos do pixman"
+ ],
+ "view_map": [
+  "mapa",
+  "o mapa",
+  "2d",
+  "2 d",
+  "de cima"
+ ]
 }

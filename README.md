@@ -7,10 +7,17 @@ ghosts take their steps. The maze is on the screen and the jam band plays along.
 
 <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/screenshot.png' alt='Pixman on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/screenshot-portrait.png' alt='Pixman on a standing screen' height='300'/>
 
+**Pixman 3D:** say *play Pixman 3D* – or *3D* while you play – and you see the maze with Pixman's
+own eyes: the neon corridor ahead, the dots on the floor, the ghosts coming at you, and a small
+map from above in the corner. Still turn by turn.
+
+<img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/screenshot-3d.png' alt='Pixman 3D on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/screenshot-3d-portrait.png' alt='Pixman 3D on a standing screen' height='300'/>
+
 ## Examples
 
 ```
 "play Pixman"                     "start Pixman over"
+"play Pixman 3D"                  "3D"  "map"   (switch while you play)
 "left"  "up"  "go right"          "forward"  "turn around"
 "where are the ghosts?"           "how many dots are left?"
 "what's my score?"  "where can I go?"  "help"
@@ -38,6 +45,20 @@ or a few minutes pass in silence.
 - Three mazes. Eat the last dot of the last one and you have won.
 
 Points: 10 a dot, 50 a star, 200 a ghost, 500 a maze.
+
+## With Pixman's own eyes (3D)
+
+The same game, the same mazes, turn by turn – seen from inside the maze, like the old 3D maze
+games:
+
+- **Left and right are Pixman's own.** *Forward* (or *up*) goes on the way Pixman looks, *left* and
+  *right* turn and walk, *turn around* (or *down*) walks back. Pixman then looks the way he went.
+- Pixman tells the ways and the ghosts the same way: *"You can go ahead and left. Misty is 3 steps ahead."*
+- The picture is the corridor ahead, up to seven squares: neon walls, side corridors where you
+  can turn, the dots and stars on the floor and the ghosts in their colours, as big as they are
+  near. A small map from above shows where you are.
+- *3D* and *map* switch while you play, and the game remembers which. In the control panel,
+  **View** sets how a new game starts. *Play Pixman 3D* through OCP works too.
 
 ## "Play ..." and OCP
 
@@ -72,6 +93,7 @@ In the control panel (*Pixman*, under Everyday): the game on now or the saved on
 
 - **Show pictures** – on.
 - **Music from the jam band** – on, at **20 %**. It is background music: low, and never turned down while Emkay speaks.
+- **View** – `map` (from above) or `3d` (with Pixman's eyes), for a new game.
 - **Layout** – `auto` (as the screen stands), `portrait` or `landscape`.
 
 **Time to think** (`answer_seconds`, 60 seconds): your move is heard without the wake word,

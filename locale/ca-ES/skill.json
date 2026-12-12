@@ -9,6 +9,7 @@
   "description": "Un joc de laberint amb la veu: ets en Pixman i et menges perles daurades en un laberint mentre els fantasmes et persegueixen. Per torns – et mous tu i després els fantasmes. Amb imatges i música. Digues «juga a Pixman».",
   "examples": [
     "juga a Pixman",
+    "juga a Pixman 3D",
     "esquerra",
     "amunt",
     "on són els fantasmes",
