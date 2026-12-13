@@ -143,5 +143,19 @@
   "2d",
   "2 d",
   "desde arriba"
+ ],
+ "rules_q": [
+  "enseña las reglas",
+  "cuáles son las reglas",
+  "las reglas",
+  "reglas"
+ ],
+ "rules_page": [
+  "Eres Pixman en un laberinto: cómete todas las perlas doradas y cuidado con los fantasmas.",
+  "Di una dirección: arriba, abajo, izquierda o derecha. Caminas hasta que el pasillo gira.",
+  "Una estrella dorada vuelve azules a los fantasmas un rato: entonces puedes atraparlos.",
+  "Si un fantasma te atrapa, pierdes una vida y empiezas de nuevo. Cada laberinto superado da una vida extra.",
+  "Pregunta dónde están los fantasmas, o cuántas perlas quedan. Di 3D para ver con los ojos de Pixman, y mapa para verlo desde arriba.",
+  "Supera el último laberinto y habrás ganado."
  ]
 }

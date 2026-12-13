@@ -145,5 +145,18 @@
   "2d",
   "2 d",
   "goitik"
+ ],
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_page": [
+  "Pixman zara labirinto batean: jan perla urre-kolore guztiak, eta kontuz mamuekin.",
+  "Esan norabide bat: gora, behera, ezkerrera edo eskuinera. Korridoreak biratu arte ibiltzen zara.",
+  "Izar urre-kolore batek mamuak urdin bihurtzen ditu denbora batez: orduan harrapa ditzakezu.",
+  "Mamu batek harrapatzen bazaitu, bizitza bat galtzen duzu eta berriro hasten zara. Labirinto bakoitza gainditzean bizitza bat gehiago.",
+  "Galdetu non daude mamuak, edo zenbat perla geratzen diren. Esan 3D Pixmanen begiekin ikusteko, eta mapa goitik ikusteko.",
+  "Gainditu azken labirintoa, eta irabazi duzu."
  ]
 }

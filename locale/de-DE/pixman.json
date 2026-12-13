@@ -146,5 +146,19 @@
   "2d",
   "2 d",
   "von oben"
+ ],
+ "rules_q": [
+  "zeig die regeln",
+  "was sind die regeln",
+  "die regeln",
+  "regeln"
+ ],
+ "rules_page": [
+  "Du bist Pixman in einem Labyrinth: friss alle goldenen Punkte und pass auf die Geister auf.",
+  "Sag eine Richtung: oben, unten, links oder rechts. Du gehst, bis der Gang abbiegt.",
+  "Ein goldener Stern macht die Geister eine Weile blau – dann kannst du sie fangen.",
+  "Fängt dich ein Geist, verlierst du ein Leben und fängst von vorn an. Ein geschafftes Labyrinth gibt ein Extraleben.",
+  "Frag wo sind die Geister, oder wie viele Punkte noch da sind. Sag 3D, um mit Pixmans Augen zu sehen, und Karte für den Blick von oben.",
+  "Schaffst du das letzte Labyrinth, hast du gewonnen."
  ]
 }

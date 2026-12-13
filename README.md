@@ -20,7 +20,7 @@ map from above in the corner. Still turn by turn.
 "play Pixman 3D"                  "3D"  "map"   (switch while you play)
 "left"  "up"  "go right"          "forward"  "turn around"
 "where are the ghosts?"           "how many dots are left?"
-"what's my score?"  "where can I go?"  "help"
+"what's my score?"  "where can I go?"  "help"  "show the rules"
 "stop playing"
 
 "spil Pixman", "venstre", "op", "hvor er spøgelserne", "hvor mange prikker er der tilbage",

@@ -146,5 +146,19 @@
   "2d",
   "2 d",
   "van boven"
+ ],
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "rules_page": [
+  "Je bent Pixman in een doolhof: eet alle gouden bolletjes op en pas op voor de spoken.",
+  "Zeg een richting: omhoog, omlaag, links of rechts. Je loopt tot de gang afslaat.",
+  "Een gouden ster maakt de spoken een tijdje blauw – dan kun je ze vangen.",
+  "Vangt een spook je, dan verlies je een leven en begin je opnieuw. Een uitgespeeld doolhof geeft een extra leven.",
+  "Vraag waar zijn de spoken, of hoeveel bolletjes er nog zijn. Zeg 3D om door Pixmans ogen te kijken, en kaart om van boven te kijken.",
+  "Speel het laatste doolhof uit, en je hebt gewonnen."
  ]
 }

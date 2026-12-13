@@ -164,3 +164,14 @@ def test_background_music_is_low_and_steady(skill):
             break
         time.sleep(0.05)
     assert played and played[-1]["steady"] is True and played[-1]["volume"] <= 0.15
+
+
+def test_show_the_rules(skill):
+    """Like the board games: the rules as a page of their own, read aloud - the next turn shows the maze again."""
+    skill.handle_play(say("play pixman"))
+    maze = skill.gui["image"]
+    turn(skill, "show the rules")
+    assert skill.said[-1].startswith("You are Pixman in a maze") and skill.gui["image"] != maze
+    assert skill.game and not skill.game.g["lost"]
+    turn(skill, "where are the ghosts")
+    assert not skill.said[-1].startswith("You are Pixman in a maze")

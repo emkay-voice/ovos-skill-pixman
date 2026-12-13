@@ -145,5 +145,19 @@
   "2d",
   "2 d",
   "des de dalt"
+ ],
+ "rules_q": [
+  "mostra les regles",
+  "quines són les regles",
+  "les regles",
+  "regles"
+ ],
+ "rules_page": [
+  "Ets en Pixman en un laberint: menja't totes les perles daurades i compte amb els fantasmes.",
+  "Digues una direcció: amunt, avall, esquerra o dreta. Camines fins que el passadís gira.",
+  "Una estrella daurada torna blaus els fantasmes una estona: llavors els pots atrapar.",
+  "Si un fantasma t'atrapa, perds una vida i tornes a començar. Cada laberint superat dona una vida extra.",
+  "Pregunta on són els fantasmes, o quantes perles queden. Digues 3D per veure amb els ulls d'en Pixman, i mapa per veure-ho des de dalt.",
+  "Supera l'últim laberint i hauràs guanyat."
  ]
 }

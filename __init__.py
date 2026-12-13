@@ -37,6 +37,7 @@ from ovos_workshop.skills.converse import ConversationalSkill
 
 from .engine import Game, new_game, normalize
 from .picture import compose, data_url
+from .rules import rules_url
 
 ICON = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-pixman/main/icon.png"
 DEFAULTS = {"music": True, "music_volume": 20, "pictures": True, "layout": "auto",
@@ -239,6 +240,9 @@ class PixmanSkill(PatientListening, ConversationalSkill, OVOSCommonPlaybackSkill
         if self._match(utterance, "restart"):
             self.start(fresh=True)
             return
+        if self._match(utterance, "rules_q"):
+            self._show_rules()
+            return
         game = self.game
         game.words = self._words()
         game.turned = self._portrait()
@@ -261,6 +265,21 @@ class PixmanSkill(PatientListening, ConversationalSkill, OVOSCommonPlaybackSkill
         self._save()
         self._play_music()
         self.speak(answer, expect_response=True)
+        self.wait_patiently(listen=self._hears_over_music())
+
+    def _show_rules(self):
+        """The rules on the screen as a page of their own, and read aloud, like
+        the board games' - the next turn shows the game again."""
+        words = self._words()
+        rules = words.get("rules_page", [])
+        if self._setting("pictures"):
+            self.gui["image"] = rules_url(words["title"], rules, self._portrait(), "#04061a")
+            self.gui["title"] = words["title"]
+            self.gui["caption"] = ""
+            self.gui["fill"] = "PreserveAspectFit"
+            self.gui["background_color"] = "#04061a"
+            self.gui.show_page("SYSTEM_ImageFrame", override_idle=True)
+        self.speak(" ".join(rules), expect_response=True)
         self.wait_patiently(listen=self._hears_over_music())
 
     def end(self):

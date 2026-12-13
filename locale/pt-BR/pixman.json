@@ -146,5 +146,19 @@
   "2d",
   "2 d",
   "de cima"
+ ],
+ "rules_q": [
+  "mostre as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_page": [
+  "Você é o Pixman num labirinto: coma todas as pérolas douradas e cuidado com os fantasmas.",
+  "Diga uma direção: cima, baixo, esquerda ou direita. Você anda até o corredor virar.",
+  "Uma estrela dourada deixa os fantasmas azuis por um tempo: aí você pode pegá-los.",
+  "Se um fantasma pegar você, você perde uma vida e começa de novo. Cada labirinto terminado dá uma vida extra.",
+  "Pergunte onde estão os fantasmas, ou quantas pérolas faltam. Diga 3D para ver com os olhos do Pixman, e mapa para ver de cima.",
+  "Termine o último labirinto e você ganhou."
  ]
 }

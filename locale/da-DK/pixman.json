@@ -145,5 +145,19 @@
   "2 d",
   "oppefra",
   "fra oven"
+ ],
+ "rules_q": [
+  "vis reglerne",
+  "hvad er reglerne",
+  "reglerne",
+  "regler"
+ ],
+ "rules_page": [
+  "Du er Pixman i en labyrint: spis alle de gyldne prikker, og pas på spøgelserne.",
+  "Sig en vej: op, ned, venstre eller højre. Du går, til gangen drejer.",
+  "En gylden stjerne gør spøgelserne blå et stykke tid – så kan du fange dem.",
+  "Fanger et spøgelse dig, mister du et liv og starter forfra. En klaret labyrint giver et ekstra liv.",
+  "Spørg hvor er spøgelserne, eller hvor mange prikker er der tilbage. Sig 3D for at se med Pixmans øjne, og kort for at se oppefra.",
+  "Klar den sidste labyrint, så har du vundet."
  ]
 }

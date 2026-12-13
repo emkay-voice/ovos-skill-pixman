@@ -146,5 +146,19 @@
   "2d",
   "2 d",
   "dall'alto"
+ ],
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole",
+  "regole"
+ ],
+ "rules_page": [
+  "Sei Pixman in un labirinto: mangia tutte le perle dorate e attento ai fantasmi.",
+  "Di' una direzione: su, giù, sinistra o destra. Cammini finché il corridoio gira.",
+  "Una stella dorata rende blu i fantasmi per un po': allora puoi prenderli.",
+  "Se un fantasma ti prende, perdi una vita e ricominci. Ogni labirinto finito dà una vita in più.",
+  "Chiedi dove sono i fantasmi, o quante perle restano. Di' 3D per vedere con gli occhi di Pixman, e mappa per vedere dall'alto.",
+  "Finisci l'ultimo labirinto e hai vinto."
  ]
 }

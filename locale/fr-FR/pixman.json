@@ -146,5 +146,19 @@
   "2d",
   "2 d",
   "vue de dessus"
+ ],
+ "rules_q": [
+  "montre les règles",
+  "quelles sont les règles",
+  "les règles",
+  "règles"
+ ],
+ "rules_page": [
+  "Tu es Pixman dans un labyrinthe : mange toutes les perles dorées et méfie-toi des fantômes.",
+  "Dis une direction : haut, bas, gauche ou droite. Tu marches jusqu'à ce que le couloir tourne.",
+  "Une étoile dorée rend les fantômes bleus un moment – alors tu peux les attraper.",
+  "Si un fantôme t'attrape, tu perds une vie et tu recommences. Un labyrinthe terminé donne une vie en plus.",
+  "Demande où sont les fantômes, ou combien il reste de perles. Dis 3D pour voir avec les yeux de Pixman, et carte pour voir d'en haut.",
+  "Termine le dernier labyrinthe, et tu as gagné."
  ]
 }

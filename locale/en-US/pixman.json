@@ -145,5 +145,19 @@
   "2 d",
   "from above",
   "top view"
+ ],
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules",
+  "rules"
+ ],
+ "rules_page": [
+  "You are Pixman in a maze: eat all the golden dots, and watch out for the ghosts.",
+  "Say a way to go: up, down, left or right. You walk until the corridor turns.",
+  "A golden star turns the ghosts blue for a while - then you can catch them.",
+  "If a ghost catches you, you lose a life and start again. A cleared maze gives an extra life.",
+  "Ask where are the ghosts, or how many dots are left. Say 3D to see with Pixman's eyes, and map to see from above.",
+  "Clear the last maze, and you have won."
  ]
 }

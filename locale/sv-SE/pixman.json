@@ -143,5 +143,19 @@
   "2d",
   "2 d",
   "ovanifrån"
+ ],
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "rules_page": [
+  "Du är Pixman i en labyrint: ät alla gyllene prickar, och se upp för spökena.",
+  "Säg ett håll: upp, ner, vänster eller höger. Du går tills gången svänger.",
+  "En gyllene stjärna gör spökena blå en stund – då kan du fånga dem.",
+  "Fångar ett spöke dig förlorar du ett liv och börjar om. En klarad labyrint ger ett extra liv.",
+  "Fråga var är spökena, eller hur många prickar är kvar. Säg 3D för att se med Pixmans ögon, och karta för att se uppifrån.",
+  "Klara den sista labyrinten, så har du vunnit."
  ]
 }

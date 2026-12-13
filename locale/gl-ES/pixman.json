@@ -144,5 +144,19 @@
   "2d",
   "2 d",
   "desde arriba"
+ ],
+ "rules_q": [
+  "amosa as regras",
+  "cales son as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_page": [
+  "Es Pixman nun labirinto: come todas as perlas douradas e coidado coas pantasmas.",
+  "Di unha dirección: arriba, abaixo, esquerda ou dereita. Camiñas ata que o corredor xira.",
+  "Unha estrela dourada volve azuis as pantasmas un anaco: entón podes collelas.",
+  "Se unha pantasma te colle, perdes unha vida e comezas de novo. Cada labirinto superado dá unha vida extra.",
+  "Pregunta onde están as pantasmas, ou cantas perlas quedan. Di 3D para ver cos ollos de Pixman, e mapa para velo desde arriba.",
+  "Supera o último labirinto e gañaches."
  ]
 }
