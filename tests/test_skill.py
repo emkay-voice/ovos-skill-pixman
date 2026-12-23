@@ -129,10 +129,10 @@ def test_the_game_goes_first_through_ovos_core(skill):
 def test_the_control_panel_page(skill):
     """controlpanel.json's status block, and its buttons, over the bus."""
     import json
-    from conftest import ROOT
+    from conftest import LANGS, ROOT
     page = json.loads((ROOT / "controlpanel.json").read_text())
     assert page["bus"] == "ovos.pixman." and (ROOT / page["icon"]).exists()
-    for lang in [d.name for d in (ROOT / "locale").iterdir()]:
+    for lang in LANGS:
         texts = json.loads((ROOT / "locale" / lang / "controlpanel.json").read_text())
         wanted = {v for v in json.dumps(page).split('"') if v.startswith("pixman.")}
         assert wanted <= set(texts), (lang, wanted - set(texts))
